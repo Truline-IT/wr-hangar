@@ -1,43 +1,40 @@
 {
- "projects": {
-  "p-samjok-mk3": {
-   "ag": 0,
-   "au": 0,
-   "cmp": 0,
-   "done": false,
-   "name": "Samjok MK2 to MK3",
-   "ts": 1790976000000,
-   "why": "Extermination 3 and 5"
-  },
-  "p-pilots": {
-   "ag": 0,
-   "au": 0,
-   "cmp": 0,
-   "done": false,
-   "name": "Seat pilots in the 10 AI controlled slots",
-   "ts": 1790976300000,
-   "why": "AI is worse than any pilot"
-  },
-  "p-drones": {
-   "ag": 0,
-   "au": 0,
-   "cmp": 0,
-   "done": false,
-   "name": "Fill the 24 empty drone slots",
-   "ts": 1790976200000,
-   "why": "18 drones owned, only 6 deployed"
-  },
-  "p-aoming": {
-   "ag": 0,
-   "au": 0,
-   "cmp": 0,
-   "done": false,
-   "name": "Arm Titan Ao Ming (Striker, Void 8, 2x Torch 10)",
-   "ts": 1790976100000,
-   "why": "313k Titan sitting empty, costs nothing"
+ "bank": {
+  "stock": {
+   "ag": 20400000,
+   "au": 64901,
+   "cells": 9724,
+   "chips": 50,
+   "dgems": 495,
+   "keys": 418,
+   "mem": 11761,
+   "mods": 19,
+   "pt": 513,
+   "ts": 1796083440000,
+   "utok": 2
+  }
+ },
+ "events": {
+  "mothership_fleet": {
+   "mod": "Active: Keel (Sequence) with Gravity Amplifier, Lock Down Blast Cannon (40,000 dmg, 50m radius, 1100m), Anti Jamming Support",
+   "name": "Mothership fleet (19 Oct)",
+   "note": "Spare turrets: Laser Blast Cannon (17,000), Enhanced Aegis System x3, Repair Blast Station x4. Orion is the pick when the enemy brings titans.",
+   "score": "",
+   "squad": "Also owned: Dreadnought (Orbital Strike), Orion (Energy Hole, +60% vs titans), Northlight, Thor, Paladin (Aegis 150,000), Roulette, Beholder (86,400, Doom Gaze), Frederick, Bifrost",
+   "ts": 1792460000000
   }
  },
  "gift_codes": {
+  "ewagrbmk": {
+   "code": "EWAGRBMK",
+   "expires": "",
+   "official": false,
+   "reward": "",
+   "src": "nerdschalk.com and urgametips.com, both of which list it as expired",
+   "status": "expired",
+   "ts": 1792418330821,
+   "url": "https://nerdschalk.com/war-robots-codes/"
+  },
   "gc_hpkj_roovbs": {
    "code": "GC-HPKJ-ROOVBS",
    "expires": "",
@@ -48,25 +45,25 @@
    "ts": 1791813542821,
    "url": "https://nerdschalk.com/war-robots-codes/"
   },
-  "warrobots10": {
-   "code": "WARROBOTS10",
+  "gc_sghq_seflki": {
+   "code": "GC-SGHQ-SEFLKI",
    "expires": "",
    "official": false,
-   "reward": "10 Attack Boosters, 10 Defense Boosters and 10 Resource Boosters per nerdschalk.com, while urgametips.com says resources for new players only",
-   "src": "nerdschalk.com, gamecodecity.com, urgametips.com, ucngame.com and gamer.org list it as active, techwiser.com lists it as expired",
-   "status": "unverified",
-   "ts": 1792418330821,
+   "reward": "150 Power Cells, given as a previous reward",
+   "src": "nerdschalk.com, which lists it as expired",
+   "status": "expired",
+   "ts": 1791813542821,
    "url": "https://nerdschalk.com/war-robots-codes/"
   },
-  "wrnewyear2025": {
-   "code": "wrnewyear2025",
-   "expires": "Valid until January 1st, 2025, as stated by ucngame.com",
+  "gc_srea_nbcaao": {
+   "code": "GC-SREA-NBCAAO",
+   "expires": "",
    "official": false,
-   "reward": "",
-   "src": "techwiser.com, and ucngame.com which is the first source to state an expiry for it",
+   "reward": "1,000,000 Silver, given as a previous reward",
+   "src": "nerdschalk.com, which lists it as expired",
    "status": "expired",
-   "ts": 1792418330821,
-   "url": "https://ucngame.com/codes/war-robots-codes/"
+   "ts": 1791813542821,
+   "url": "https://nerdschalk.com/war-robots-codes/"
   },
   "gc_sudi_amhvdj": {
    "code": "GC-SUDI-AMHVDJ",
@@ -75,6 +72,36 @@
    "reward": "100 Gold, given as a previous reward",
    "src": "nerdschalk.com, which lists it as expired",
    "status": "expired",
+   "ts": 1791813542821,
+   "url": "https://nerdschalk.com/war-robots-codes/"
+  },
+  "gc_toqz_skabbd": {
+   "code": "GC-TOQZ-SKABBD",
+   "expires": "",
+   "official": false,
+   "reward": "1 Blue Data Pad (Silver), given as a previous reward",
+   "src": "nerdschalk.com, which lists it as expired",
+   "status": "expired",
+   "ts": 1791813542821,
+   "url": "https://nerdschalk.com/war-robots-codes/"
+  },
+  "iamback_gold": {
+   "code": "IAMBACK-GOLD",
+   "expires": "",
+   "official": false,
+   "reward": "Free gold",
+   "src": "nerdschalk.com, also listed as active on minutetactics.com",
+   "status": "unverified",
+   "ts": 1791813542821,
+   "url": "https://nerdschalk.com/war-robots-codes/"
+  },
+  "iamback_memorium": {
+   "code": "IAMBACK-MEMORIUM",
+   "expires": "",
+   "official": false,
+   "reward": "Free memorium",
+   "src": "nerdschalk.com, also listed as active on minutetactics.com",
+   "status": "unverified",
    "ts": 1791813542821,
    "url": "https://nerdschalk.com/war-robots-codes/"
   },
@@ -88,76 +115,6 @@
    "ts": 1791813542821,
    "url": "https://www.minutetactics.com/codes/war-robots-promo-codes"
   },
-  "robots2026live": {
-   "code": "ROBOTS2026LIVE",
-   "expires": "",
-   "official": false,
-   "reward": "200 Black Market Keys",
-   "src": "gamer.org, article dated 25 September 2026, which lists it as active. The same page also lists plain alphabet strings as active, so its list is weak evidence",
-   "status": "unverified",
-   "ts": 1792418330821,
-   "url": "https://www.gamer.org/war-robots-codes/"
-  },
-  "gc_toqz_skabbd": {
-   "code": "GC-TOQZ-SKABBD",
-   "expires": "",
-   "official": false,
-   "reward": "1 Blue Data Pad (Silver), given as a previous reward",
-   "src": "nerdschalk.com, which lists it as expired",
-   "status": "expired",
-   "ts": 1791813542821,
-   "url": "https://nerdschalk.com/war-robots-codes/"
-  },
-  "wrchristmas2025": {
-   "code": "wrchristmas2025",
-   "expires": "Valid until December 26th, 2024, as stated by ucngame.com",
-   "official": false,
-   "reward": "",
-   "src": "nerdschalk.com, which lists it as expired, and ucngame.com which is the first source to state an expiry for it",
-   "status": "expired",
-   "ts": 1792418330821,
-   "url": "https://ucngame.com/codes/war-robots-codes/"
-  },
-  "ewagrbmk": {
-   "code": "EWAGRBMK",
-   "expires": "",
-   "official": false,
-   "reward": "",
-   "src": "nerdschalk.com and urgametips.com, both of which list it as expired",
-   "status": "expired",
-   "ts": 1792418330821,
-   "url": "https://nerdschalk.com/war-robots-codes/"
-  },
-  "gc_srea_nbcaao": {
-   "code": "GC-SREA-NBCAAO",
-   "expires": "",
-   "official": false,
-   "reward": "1,000,000 Silver, given as a previous reward",
-   "src": "nerdschalk.com, which lists it as expired",
-   "status": "expired",
-   "ts": 1791813542821,
-   "url": "https://nerdschalk.com/war-robots-codes/"
-  },
-  "warrobots999": {
-   "code": "warrobots999",
-   "expires": "",
-   "official": false,
-   "reward": "1 Blue Data Pad in Silver, as stated by ucngame.com",
-   "src": "techwiser.com, also listed by ucngame.com and mobi.gg",
-   "status": "expired",
-   "ts": 1792418330821,
-   "url": "https://techwiser.com/war-robots-codes/"
-  },
-  "iamback_gold": {
-   "code": "IAMBACK-GOLD",
-   "expires": "",
-   "official": false,
-   "reward": "Free gold",
-   "src": "nerdschalk.com, also listed as active on minutetactics.com",
-   "status": "unverified",
-   "ts": 1791813542821,
-   "url": "https://nerdschalk.com/war-robots-codes/"
-  },
   "iamback_modules": {
    "code": "IAMBACK-MODULES",
    "expires": "",
@@ -168,35 +125,25 @@
    "ts": 1792418330821,
    "url": "https://nerdschalk.com/war-robots-codes/"
   },
-  "webshopfirstcode01": {
-   "code": "webshopfirstcode01",
+  "robots2026live": {
+   "code": "ROBOTS2026LIVE",
    "expires": "",
    "official": false,
-   "reward": "",
-   "src": "techwiser.com, also listed as expired by urgametips.com",
-   "status": "expired",
-   "ts": 1792418330821,
-   "url": "https://techwiser.com/war-robots-codes/"
-  },
-  "iamback_memorium": {
-   "code": "IAMBACK-MEMORIUM",
-   "expires": "",
-   "official": false,
-   "reward": "Free memorium",
-   "src": "nerdschalk.com, also listed as active on minutetactics.com",
+   "reward": "200 Black Market Keys",
+   "src": "gamer.org, article dated 25 September 2026, which lists it as active. The same page also lists plain alphabet strings as active, so its list is weak evidence",
    "status": "unverified",
-   "ts": 1791813542821,
-   "url": "https://nerdschalk.com/war-robots-codes/"
+   "ts": 1792418330821,
+   "url": "https://www.gamer.org/war-robots-codes/"
   },
-  "wrfirstcode01": {
-   "code": "WRFIRSTCODE01",
+  "warrobots10": {
+   "code": "WARROBOTS10",
    "expires": "",
    "official": false,
-   "reward": "",
-   "src": "techwiser.com",
-   "status": "expired",
-   "ts": 1791601501468,
-   "url": "https://techwiser.com/war-robots-codes/"
+   "reward": "10 Attack Boosters, 10 Defense Boosters and 10 Resource Boosters per nerdschalk.com, while urgametips.com says resources for new players only",
+   "src": "nerdschalk.com, gamecodecity.com, urgametips.com, ucngame.com and gamer.org list it as active, techwiser.com lists it as expired",
+   "status": "unverified",
+   "ts": 1792418330821,
+   "url": "https://nerdschalk.com/war-robots-codes/"
   },
   "warrobots10years": {
    "code": "WARROBOTS10YEARS",
@@ -208,15 +155,25 @@
    "ts": 1792418330821,
    "url": "https://www.gamer.org/war-robots-codes/"
   },
-  "gc_sghq_seflki": {
-   "code": "GC-SGHQ-SEFLKI",
+  "warrobots999": {
+   "code": "warrobots999",
    "expires": "",
    "official": false,
-   "reward": "150 Power Cells, given as a previous reward",
-   "src": "nerdschalk.com, which lists it as expired",
+   "reward": "1 Blue Data Pad in Silver, as stated by ucngame.com",
+   "src": "techwiser.com, also listed by ucngame.com and mobi.gg",
    "status": "expired",
-   "ts": 1791813542821,
-   "url": "https://nerdschalk.com/war-robots-codes/"
+   "ts": 1792418330821,
+   "url": "https://techwiser.com/war-robots-codes/"
+  },
+  "webshopfirstcode01": {
+   "code": "webshopfirstcode01",
+   "expires": "",
+   "official": false,
+   "reward": "",
+   "src": "techwiser.com, also listed as expired by urgametips.com",
+   "status": "expired",
+   "ts": 1792418330821,
+   "url": "https://techwiser.com/war-robots-codes/"
   },
   "wr2026discord": {
    "code": "WR2026DISCORD",
@@ -227,148 +184,47 @@
    "status": "unverified",
    "ts": 1792418330821,
    "url": "https://www.gamer.org/war-robots-codes/"
-  }
- },
- "pilots": {
-  "nessa_riggs": {
-   "lvl": 1,
-   "nm": "Nessa Riggs (Raven), on Raven"
   },
-  "lucius_palma": {
-   "lvl": 22,
-   "nm": "Lucius Palma (Hastatus)"
-  },
-  "gloria_earhart_spares": {
-   "lvl": 1,
-   "nm": "Gloria Earhart (Raptor) x3 spare"
-  },
-  "kai_ruo": {
-   "lvl": 1,
-   "nm": "Kai Ruo (Vector)"
-  },
-  "james_velocci": {
-   "lvl": 1,
-   "nm": "James Velocci (Condor)"
-  },
-  "sophie_kovac": {
-   "lvl": 1,
-   "nm": "Sophie Kovač (Natasha), on Natasha"
-  },
-  "alika_renner": {
-   "lvl": 1,
-   "nm": "Alika Renner (Ao Jun), on Ao Jun"
-  },
-  "danny_kiberia": {
-   "lvl": 21,
-   "nm": "Danny Kiberia (Rex)"
-  },
-  "nova_light": {
-   "lvl": 1,
-   "nm": "Nova Light (Bagliore)"
-  },
-  "spare_copies": {
-   "lvl": 1,
-   "nm": "Spare copies: 3V3R3TT x2 (lvl 1, one on Samjok, one on Kaji lvl 2), Hugo Booker, Mei Lan, Single Malt, Willa Owe (on Retro Revenant), James Velocci (on Hastatus), John Orsted (on Khepri)"
-  },
-  "rolf_garcia": {
-   "lvl": 1,
-   "nm": "Rolf Garcia (Nether)"
-  },
-  "svyatogor": {
-   "lvl": 1,
-   "nm": "Svyatogor Belo… (Fafnir), on Fafnir"
-  },
-  "kyle_rogers": {
-   "lvl": 1,
-   "nm": "Kyle Rogers (Inquisitor), on Inquisitor"
-  },
-  "livia_borgia": {
-   "lvl": 1,
-   "nm": "Livia Borgia (Condor) x3"
-  },
-  "gina_bertini": {
-   "lvl": 1,
-   "nm": "Gina Bertini (Raptor)"
-  },
-  "jill_summers": {
-   "lvl": 1,
-   "nm": "Jill Summers (Seraph) x2"
-  },
-  "ryder_mourn": {
-   "lvl": 1,
-   "nm": "Ryder Mourn (Stryx)"
-  },
-  "john_orsted": {
-   "lvl": 1,
-   "nm": "John Orsted (Pathfinder)"
-  }
- },
- "matches": {
-  "m_20261005_1803": {
-   "dmg": 641193,
-   "lost": "",
-   "mode": "Domination",
-   "note": "Squad. Won by beacon control. 2nd on team. 2 kills, 1 assist, 0 beacons, 974 honor. +350,640 silver, 3 gold, 4 keys. Alive at the end, so it counts for the squad survive task.",
-   "res": "Win",
-   "ts": 1791237792000
-  },
-  "m_20261019_2046": {
-   "dmg": 4426137,
-   "lost": "",
-   "mode": "Team Deathmatch",
-   "note": "Arcane Castle, Hangar 2, squad with LIL.DUDE. Won 34-16, 2nd on team, 13 kills, 3 assists. Team tab shows 4,426,137 damage; rewards tab shows 2,963,005 dealt. Killed once by DusTeR71's Scorpion.",
-   "res": "Win",
-   "ts": 1792457160000
-  },
-  "m_20261005_1759": {
-   "dmg": 3450834,
-   "lost": "",
-   "mode": "Domination",
-   "note": "Squad with graggs01. #1 on team. 6 kills, 1 assist, 1 beacon, 1599 honor. +575,640 silver, 4 keys. Alive at the end, so it should count for the squad survive task.",
-   "res": "Loss",
-   "ts": 1791237572000
-  }
- },
- "intel_meta": {
-  "meta": {
-   "ok": true,
+  "wrchristmas2025": {
+   "code": "wrchristmas2025",
+   "expires": "Valid until December 26th, 2024, as stated by ucngame.com",
+   "official": false,
+   "reward": "",
+   "src": "nerdschalk.com, which lists it as expired, and ucngame.com which is the first source to state an expiry for it",
+   "status": "expired",
    "ts": 1792418330821,
-   "ver": "12.4"
-  }
- },
- "bank": {
-  "stock": {
-   "ag": 30600000,
-   "au": 32289,
-   "cells": 9724,
-   "chips": 50,
-   "dgems": 495,
-   "keys": 18393,
-   "mem": 11761,
-   "mods": 19,
-   "pt": 2895,
-   "utok": 2
+   "url": "https://ucngame.com/codes/war-robots-codes/"
+  },
+  "wrfirstcode01": {
+   "code": "WRFIRSTCODE01",
+   "expires": "",
+   "official": false,
+   "reward": "",
+   "src": "techwiser.com",
+   "status": "expired",
+   "ts": 1791601501468,
+   "url": "https://techwiser.com/war-robots-codes/"
+  },
+  "wrnewyear2025": {
+   "code": "wrnewyear2025",
+   "expires": "Valid until January 1st, 2025, as stated by ucngame.com",
+   "official": false,
+   "reward": "",
+   "src": "techwiser.com, and ucngame.com which is the first source to state an expiry for it",
+   "status": "expired",
+   "ts": 1792418330821,
+   "url": "https://ucngame.com/codes/war-robots-codes/"
   }
  },
  "intel": {
-  "12_4_andor_miharr": {
-   "body": "Andor Miharr has two skills. A Bet on Life increases Shell's damage while the ability is active. Infinite Luck makes Glacier, Cryo and Rime deal more damage. The notes give no numbers for either skill.",
+  "12_1_live_show_26_mrg": {
+   "body": "The official Live Show hub publishes the Martian Robotic Games, a competition among five corporations across weekly disciplines, with dates given as April 14 to May 19. The page says the corporation that wins each week determines the following week's Gift Marathon, and that the MRG winner chooses the build given away in the 12.1 Gift Marathon. It also lists a Titan Tournament extra reward for weekly voting and a People's Choice poll where each vote counts as 5,000,000 Durability repaired for the chosen corporation. The page states no reward contents and no dates for the Gift Marathons themselves.",
    "draft": false,
-   "head": "New pilot Andor Miharr buffs Shell",
-   "hit": true,
-   "ts": 1791388681665,
-   "url": "https://warrobots.com/en/posts/422",
-   "ver": "12.4",
-   "why": "William owns Shell. The published A Bet on Life skill increases Shell damage while its ability is active."
-  },
-  "12_4_prena": {
-   "body": "Prena deals additional damage to targets caught in Gravity Lift and additional damage generally. It also removes Lock Down and Slowdown effects when the pilot gains Invisibility and grants bonus speed, and it makes remote weapons deal additional damage. The official notes give no numbers for any of these. From the community patch notes archive at warrobots.wiki, not an official developer post, the Gravity Lift damage bonus runs 18 percent at level 1 then 20, 22, 24, 26 and 28 percent through level 6, with a figure of 40 shown at level 12 and levels 7 through 11 hidden behind a show more control on that page. The same source gives Additional Damage as 7 percent at levels 4 through 6, lists the Invisibility skill with no bonus speed figure at all, and shows More Damage for Remote Weapons unlocking at level 12 with a value of 25. It puts the full upgrade at 1,000 Microchips plus 1 Upgrade Token and dates the drone to 22 September 2026. Source page: https://warrobots.wiki/info/drones/dprena",
-   "draft": false,
-   "head": "New drone Prena",
+   "head": "Live Show 26 Martian Robotic Games and Gift Marathons",
    "hit": false,
    "ts": 1791813542821,
-   "url": "https://warrobots.com/en/posts/422",
-   "ver": "12.4",
+   "url": "https://liveshow.warrobots.com",
+   "ver": "12.1",
    "why": ""
   },
   "12_2_anaksor": {
@@ -381,26 +237,6 @@
    "ver": "12.2",
    "why": "William owns Anaksor. The published change cuts its invisibility from 5 seconds to 3 and doubles the see through range from 75 m to 150 m."
   },
-  "12_4_iaraghi": {
-   "body": "Iaraghi is a charge up energy weapon with the Defense Breach effect and 600 m range. At full charge it deals 45,000 damage per particle in the Light version, 67,500 in the Medium version and 90,000 in the Heavy version, firing 6 particles per shot at a 1 second shot interval. Ammo is 6, reload interval is 5 seconds primary plus 5 seconds secondary, and reload amount is 1 primary plus 5 secondary. The notes state that the secondary charges ignore any Defense Mitigation, Reflector and Forcefield defence systems, and that when the weapon is fully charged its main charge gets the same effect.",
-   "draft": false,
-   "head": "New weapons Iaraghi Light, Medium and Heavy",
-   "hit": true,
-   "ts": 1791388681665,
-   "url": "https://warrobots.com/en/posts/422",
-   "ver": "12.4",
-   "why": "William owns Shell, Dux MK2 and Frozen Dagon MK2. The published Defense Breach effect means Iaraghi charges ignore Defense Mitigation, Reflector and Forcefield defence systems."
-  },
-  "12_4_ultimate_rime": {
-   "body": "Ultimate Rime has 350 m range, 2,205 damage per particle, 1 particle per shot, a 0.06 second shot interval, 35 ammo, a 0.3 second reload interval and a reload amount of 1.",
-   "draft": false,
-   "head": "Ultimate Rime released",
-   "hit": false,
-   "ts": 1791388681665,
-   "url": "https://warrobots.com/en/posts/422",
-   "ver": "12.4",
-   "why": ""
-  },
   "12_2_rex": {
    "body": "Movement speed increased. Predator Rush cooldown moved from 10 seconds to 14.",
    "draft": false,
@@ -410,46 +246,6 @@
    "url": "https://warrobots.com/en/posts/417",
    "ver": "12.2",
    "why": "William owns Blaze Rex. The published change raises its movement speed and moves the Predator Rush cooldown from 10 seconds to 14."
-  },
-  "12_4_dedopali": {
-   "body": "Dedopali arrives with 330,000 durability, 50 km/h movement speed and a loadout of 1 Heavy plus 2 Light slots. It carries Swarm, which deploys three autonomous pods, Invisibility lasting 7 seconds on a 15 second cooldown, and Gravity Lift lasting 7 seconds, with an 8 second ability cooldown. The MK2 bonus raises Gravity Lift duration from 5 to 7 seconds and the MK3 bonus raises Invisibility duration from 5 to 7 seconds.",
-   "draft": false,
-   "head": "New robot Dedopali",
-   "hit": false,
-   "ts": 1791388681665,
-   "url": "https://warrobots.com/en/posts/422",
-   "ver": "12.4",
-   "why": ""
-  },
-  "12_4_spare_parts_weapon_costs": {
-   "body": "The post sets Tier 4 weapon MK1 costs at 100, 200, 400, 600, 800, 1,000, 1,200, 1,400, 1,600, 1,800 and 2,000 Spare Parts for levels 1 through 11, then 2,000 Spare Parts for each MK2 level from 1 through 11. It states that 65,460 minutes of upgrade time are substituted with 33,100 Spare Parts. The post says the feature is under test during 12.4, so these figures are not final.",
-   "draft": true,
-   "head": "Tier 4 weapon upgrade cost in Spare Parts",
-   "hit": true,
-   "ts": 1791388681665,
-   "url": "https://warrobots.com/en/posts/421",
-   "ver": "12.4",
-   "why": "William's MK2 weapons include Kirin MK2 and Discipline MK2. The post sets 2,000 Spare Parts per level for Tier 4 weapon MK2 levels."
-  },
-  "12_4_donnie_woo": {
-   "body": "Donnie Woo brings two skills. Donnie's Blindness makes gravity missiles deal additional damage and inflict Blind. Woo Hoo decreases the primary charge reload time of Iaraghi. The notes give no numbers for either skill.",
-   "draft": false,
-   "head": "New pilot Donnie Woo",
-   "hit": false,
-   "ts": 1791388681665,
-   "url": "https://warrobots.com/en/posts/422",
-   "ver": "12.4",
-   "why": ""
-  },
-  "12_4_simulation_errors_event": {
-   "body": "The 12.4 event started on September 22, with daily rewards in the Event Hub and the News section. Its collectible reward is the title SIMULATION OPERATOR.",
-   "draft": false,
-   "head": "Simulation Errors event",
-   "hit": false,
-   "ts": 1791388681665,
-   "url": "https://warrobots.com/en/posts/422",
-   "ver": "12.4",
-   "why": ""
   },
   "12_3_1_vector": {
    "body": "From the community patch notes archive at warrobots.wiki, not an official developer post. The archive lists a version 12.3.1 dated 21 August 2026 that has no counterpart anywhere in the official news feed, and its only entry is a Vector nerf. VectorReflector is no longer active for the full duration of the ability, and Vector now gains it only during the slowdown phase and the melee attack. The archive gives no before and after numbers and lists no additions, buffs or fixes for this version.",
@@ -461,30 +257,80 @@
    "ver": "12.3.1",
    "why": ""
   },
-  "12_4_ultimate_shell": {
-   "body": "Ultimate Shell has 601,000 durability, 43 km/h movement speed and 1 Heavy plus 2 Light slots. Its Ultimate Atom ability lasts 7 seconds on a 5 second cooldown and raises speed by 245 percent, with front shields of 305,550, side shields of 213,900 and rear shields of 168,000. The MK2 bonus adds 20 percent ability damage and the MK3 bonus adds 50 percent shield durability. The notes also say the blast radius is expanded and that the physical shields now fully regenerate with each ability activation, with no before and after figure given for the blast radius.",
+  "12_4_andor_miharr": {
+   "body": "Andor Miharr has two skills. A Bet on Life increases Shell's damage while the ability is active. Infinite Luck makes Glacier, Cryo and Rime deal more damage. The notes give no numbers for either skill.",
    "draft": false,
-   "head": "Ultimate Shell released",
+   "head": "New pilot Andor Miharr buffs Shell",
    "hit": true,
    "ts": 1791388681665,
    "url": "https://warrobots.com/en/posts/422",
    "ver": "12.4",
-   "why": "William owns Shell. The published Ultimate version carries 601,000 durability, the Ultimate Atom ability and shields that fully regenerate on each activation."
+   "why": "William owns Shell. The published A Bet on Life skill increases Shell damage while its ability is active."
   },
-  "general_gift_codes": {
-   "body": "The MY.GAMES support article says gift codes are redeemed in the Gift Codes tab of the War Robots Web Shop at wr.my.games/usegiftcode, by entering your player ID and the code, pressing Activate, then claiming the gift in game. It states there are different code types, including single use codes and codes with an activation limit that expire after a set number of redemptions.",
+  "12_4_cryo_buff": {
+   "body": "The notes say cryogenic weapons were buffed across the board with an increased fire rate, faster reload speed, higher damage and a larger area of effect radius. The post names Glacier, Cryo and Rime and gives no before and after numbers for the buff itself.",
    "draft": false,
-   "head": "Official gift code redemption exists",
+   "head": "Ultimate cryogenic weapons buffed",
    "hit": false,
-   "ts": 1791601501468,
-   "url": "https://support.my.games/wr/account_issues/5199",
-   "ver": "general",
+   "ts": 1791388681665,
+   "url": "https://warrobots.com/en/posts/422",
+   "ver": "12.4",
    "why": ""
   },
-  "12_4_ultimate_glacier": {
-   "body": "Ultimate Glacier has 350 m range, 4,032 damage per particle, 1 particle per shot, a 0.06 second shot interval, 35 ammo, a 0.3 second reload interval and a reload amount of 1.",
+  "12_4_dedopali": {
+   "body": "Dedopali arrives with 330,000 durability, 50 km/h movement speed and a loadout of 1 Heavy plus 2 Light slots. It carries Swarm, which deploys three autonomous pods, Invisibility lasting 7 seconds on a 15 second cooldown, and Gravity Lift lasting 7 seconds, with an 8 second ability cooldown. The MK2 bonus raises Gravity Lift duration from 5 to 7 seconds and the MK3 bonus raises Invisibility duration from 5 to 7 seconds.",
    "draft": false,
-   "head": "Ultimate Glacier released",
+   "head": "New robot Dedopali",
+   "hit": false,
+   "ts": 1791388681665,
+   "url": "https://warrobots.com/en/posts/422",
+   "ver": "12.4",
+   "why": ""
+  },
+  "12_4_donnie_woo": {
+   "body": "Donnie Woo brings two skills. Donnie's Blindness makes gravity missiles deal additional damage and inflict Blind. Woo Hoo decreases the primary charge reload time of Iaraghi. The notes give no numbers for either skill.",
+   "draft": false,
+   "head": "New pilot Donnie Woo",
+   "hit": false,
+   "ts": 1791388681665,
+   "url": "https://warrobots.com/en/posts/422",
+   "ver": "12.4",
+   "why": ""
+  },
+  "12_4_fixes": {
+   "body": "The patch corrects the Durability Extender turret durability increase and resolves a Tensor and Raptor Gray damage reduction issue. It also fixes event display and access button problems and a black or gray screen bug in combat.",
+   "draft": false,
+   "head": "Technical fixes in 12.4",
+   "hit": false,
+   "ts": 1791388681665,
+   "url": "https://warrobots.com/en/posts/422",
+   "ver": "12.4",
+   "why": ""
+  },
+  "12_4_iaraghi": {
+   "body": "Iaraghi is a charge up energy weapon with the Defense Breach effect and 600 m range. At full charge it deals 45,000 damage per particle in the Light version, 67,500 in the Medium version and 90,000 in the Heavy version, firing 6 particles per shot at a 1 second shot interval. Ammo is 6, reload interval is 5 seconds primary plus 5 seconds secondary, and reload amount is 1 primary plus 5 secondary. The notes state that the secondary charges ignore any Defense Mitigation, Reflector and Forcefield defence systems, and that when the weapon is fully charged its main charge gets the same effect.",
+   "draft": false,
+   "head": "New weapons Iaraghi Light, Medium and Heavy",
+   "hit": true,
+   "ts": 1791388681665,
+   "url": "https://warrobots.com/en/posts/422",
+   "ver": "12.4",
+   "why": "William owns Shell, Dux MK2 and Frozen Dagon MK2. The published Defense Breach effect means Iaraghi charges ignore Defense Mitigation, Reflector and Forcefield defence systems."
+  },
+  "12_4_prena": {
+   "body": "Prena deals additional damage to targets caught in Gravity Lift and additional damage generally. It also removes Lock Down and Slowdown effects when the pilot gains Invisibility and grants bonus speed, and it makes remote weapons deal additional damage. The official notes give no numbers for any of these. From the community patch notes archive at warrobots.wiki, not an official developer post, the Gravity Lift damage bonus runs 18 percent at level 1 then 20, 22, 24, 26 and 28 percent through level 6, with a figure of 40 shown at level 12 and levels 7 through 11 hidden behind a show more control on that page. The same source gives Additional Damage as 7 percent at levels 4 through 6, lists the Invisibility skill with no bonus speed figure at all, and shows More Damage for Remote Weapons unlocking at level 12 with a value of 25. It puts the full upgrade at 1,000 Microchips plus 1 Upgrade Token and dates the drone to 22 September 2026. Source page: https://warrobots.wiki/info/drones/dprena",
+   "draft": false,
+   "head": "New drone Prena",
+   "hit": false,
+   "ts": 1791813542821,
+   "url": "https://warrobots.com/en/posts/422",
+   "ver": "12.4",
+   "why": ""
+  },
+  "12_4_simulation_errors_event": {
+   "body": "The 12.4 event started on September 22, with daily rewards in the Event Hub and the News section. Its collectible reward is the title SIMULATION OPERATOR.",
+   "draft": false,
+   "head": "Simulation Errors event",
    "hit": false,
    "ts": 1791388681665,
    "url": "https://warrobots.com/en/posts/422",
@@ -511,46 +357,2710 @@
    "ver": "12.4",
    "why": "William's MK2 robots include Samjok MK2, ULTIMATE Spectre MK2, Dux MK2 and Frozen Dagon MK2. The post sets 3,000 Spare Parts per level for Tier 4 robot MK2 levels."
   },
-  "12_4_fixes": {
-   "body": "The patch corrects the Durability Extender turret durability increase and resolves a Tensor and Raptor Gray damage reduction issue. It also fixes event display and access button problems and a black or gray screen bug in combat.",
+  "12_4_spare_parts_weapon_costs": {
+   "body": "The post sets Tier 4 weapon MK1 costs at 100, 200, 400, 600, 800, 1,000, 1,200, 1,400, 1,600, 1,800 and 2,000 Spare Parts for levels 1 through 11, then 2,000 Spare Parts for each MK2 level from 1 through 11. It states that 65,460 minutes of upgrade time are substituted with 33,100 Spare Parts. The post says the feature is under test during 12.4, so these figures are not final.",
+   "draft": true,
+   "head": "Tier 4 weapon upgrade cost in Spare Parts",
+   "hit": true,
+   "ts": 1791388681665,
+   "url": "https://warrobots.com/en/posts/421",
+   "ver": "12.4",
+   "why": "William's MK2 weapons include Kirin MK2 and Discipline MK2. The post sets 2,000 Spare Parts per level for Tier 4 weapon MK2 levels."
+  },
+  "12_4_ultimate_glacier": {
+   "body": "Ultimate Glacier has 350 m range, 4,032 damage per particle, 1 particle per shot, a 0.06 second shot interval, 35 ammo, a 0.3 second reload interval and a reload amount of 1.",
    "draft": false,
-   "head": "Technical fixes in 12.4",
+   "head": "Ultimate Glacier released",
    "hit": false,
    "ts": 1791388681665,
    "url": "https://warrobots.com/en/posts/422",
    "ver": "12.4",
    "why": ""
   },
-  "12_1_live_show_26_mrg": {
-   "body": "The official Live Show hub publishes the Martian Robotic Games, a competition among five corporations across weekly disciplines, with dates given as April 14 to May 19. The page says the corporation that wins each week determines the following week's Gift Marathon, and that the MRG winner chooses the build given away in the 12.1 Gift Marathon. It also lists a Titan Tournament extra reward for weekly voting and a People's Choice poll where each vote counts as 5,000,000 Durability repaired for the chosen corporation. The page states no reward contents and no dates for the Gift Marathons themselves.",
+  "12_4_ultimate_rime": {
+   "body": "Ultimate Rime has 350 m range, 2,205 damage per particle, 1 particle per shot, a 0.06 second shot interval, 35 ammo, a 0.3 second reload interval and a reload amount of 1.",
    "draft": false,
-   "head": "Live Show 26 Martian Robotic Games and Gift Marathons",
-   "hit": false,
-   "ts": 1791813542821,
-   "url": "https://liveshow.warrobots.com",
-   "ver": "12.1",
-   "why": ""
-  },
-  "12_4_cryo_buff": {
-   "body": "The notes say cryogenic weapons were buffed across the board with an increased fire rate, faster reload speed, higher damage and a larger area of effect radius. The post names Glacier, Cryo and Rime and gives no before and after numbers for the buff itself.",
-   "draft": false,
-   "head": "Ultimate cryogenic weapons buffed",
+   "head": "Ultimate Rime released",
    "hit": false,
    "ts": 1791388681665,
    "url": "https://warrobots.com/en/posts/422",
    "ver": "12.4",
    "why": ""
+  },
+  "12_4_ultimate_shell": {
+   "body": "Ultimate Shell has 601,000 durability, 43 km/h movement speed and 1 Heavy plus 2 Light slots. Its Ultimate Atom ability lasts 7 seconds on a 5 second cooldown and raises speed by 245 percent, with front shields of 305,550, side shields of 213,900 and rear shields of 168,000. The MK2 bonus adds 20 percent ability damage and the MK3 bonus adds 50 percent shield durability. The notes also say the blast radius is expanded and that the physical shields now fully regenerate with each ability activation, with no before and after figure given for the blast radius.",
+   "draft": false,
+   "head": "Ultimate Shell released",
+   "hit": true,
+   "ts": 1791388681665,
+   "url": "https://warrobots.com/en/posts/422",
+   "ver": "12.4",
+   "why": "William owns Shell. The published Ultimate version carries 601,000 durability, the Ultimate Atom ability and shields that fully regenerate on each activation."
+  },
+  "12_5_ammit": {
+   "body": "Durability 495,000 to 550,000. Speed 52 to 35 km/h. Ability duration 10 to 6 s, cooldown 8 to 13 s.",
+   "draft": false,
+   "head": "Ammit slower, shorter ability",
+   "hit": true,
+   "ts": 1796084973125,
+   "url": "https://warrobots.com/news/1002-war-robots-12-5-update-notes",
+   "ver": "12.5",
+   "why": "Ammit MK2 gains durability but moves at 35 km/h with a shorter ability."
+  },
+  "12_5_anaksor": {
+   "body": "Durability 330,000 to 260,000. Invisibility charges MK2 and MK3 3 to 2, MK1 2 to 1. Speed 55 to 58 km/h. Built in weapon 7500 to 4875 per particle.",
+   "draft": false,
+   "head": "Anaksor durability and invisibility charges cut",
+   "hit": true,
+   "ts": 1796084973125,
+   "url": "https://warrobots.com/news/1002-war-robots-12-5-update-notes",
+   "ver": "12.5",
+   "why": "Anaksor MK2 drops to 2 invisibility charges and loses durability."
+  },
+  "12_5_drones_pilots": {
+   "body": "Seeker Counterblind 500 to 600 m, Quantum Sensor 200 to 150 m. Fhtagn kill damage 10% to 7%. Lar Deathmark 15% to 10%. Ines Diaz (Vulcan) skills cut and no longer apply to Lumen-H. Sigrid Solmer (Bjorn) Strength of Spirit 13% to 10%. Several pilots no longer apply to newer weapons.",
+   "draft": false,
+   "head": "Drone and pilot changes",
+   "hit": true,
+   "ts": 1796084973125,
+   "url": "https://warrobots.com/news/1002-war-robots-12-5-update-notes",
+   "ver": "12.5",
+   "why": "Seeker and Fhtagn drones, and the Vulcan and Bjorn pilots, change."
+  },
+  "12_5_flamers": {
+   "body": "Shot interval 0.07 to 0.15 s. Time to overheat 13 to 10 s. Damage Celsius 1350 to 1485, Fahrenheit 2000 to 2223, Kelvin 2650 to 2970.",
+   "draft": false,
+   "head": "Celsius, Fahrenheit, Kelvin rework",
+   "hit": true,
+   "ts": 1796084973125,
+   "url": "https://warrobots.com/news/1002-war-robots-12-5-update-notes",
+   "ver": "12.5",
+   "why": "Your Celsius copies change fire rate, overheat and damage."
+  },
+  "12_5_iaraghi": {
+   "body": "Iaraghi-L 22,500 to 15,750, M 33,750 to 23,625, H 45,000 to 31,500 per particle.",
+   "draft": false,
+   "head": "Iaraghi damage cut",
+   "hit": true,
+   "ts": 1796084973125,
+   "url": "https://warrobots.com/news/1002-war-robots-12-5-update-notes",
+   "ver": "12.5",
+   "why": "Your Iaraghi-L and Iaraghi-L MK2 hit less."
+  },
+  "12_5_lumen": {
+   "body": "Lumen-L 650 to 1000, M 975 to 1500, H 1300 to 2000. Thermal Breach bonus per stack 1.15 to 0.15.",
+   "draft": false,
+   "head": "Lumen damage up, Thermal Breach stack down",
+   "hit": true,
+   "ts": 1796084973125,
+   "url": "https://warrobots.com/news/1002-war-robots-12-5-update-notes",
+   "ver": "12.5",
+   "why": "Lumen-L and Omen Lumen-L get higher base damage, smaller stack bonus."
+  },
+  "12_5_new_content": {
+   "body": "New robot Nekton (1 Heavy, 3 Light, 320,000 durability, 55 km/h, Abyss 10 s). New weapons Mesmer L, M, H at 1690 / 2535 / 3380 damage per particle, 600 m, 30 ammo. New drone Object and mothership Roswell (no numbers published). Ultimate Loki and Ultimate Gust added. Event Halloween Interlopers from 27 October.",
+   "draft": false,
+   "head": "New in 12.5: Nekton, Mesmer, Object drone, Roswell",
+   "hit": true,
+   "ts": 1796084973125,
+   "url": "https://warrobots.com/news/1002-war-robots-12-5-update-notes",
+   "ver": "12.5",
+   "why": "You own Martian Nekton MK2 and Mesmer-L MK2 copies from this update."
+  },
+  "12_5_oneshots_missiles": {
+   "body": "Hippo 27,500 to 26,125, Kroko 36,600 to 39,187, Liodari 55,000 to 52,250, reload 5 to 6 s. Pow 15,500 to 16,275, Boom 30,600 to 32,130, reload 7 to 10 s.",
+   "draft": false,
+   "head": "Liodari family and Pow family slower reload",
+   "hit": true,
+   "ts": 1796084973125,
+   "url": "https://warrobots.com/news/1002-war-robots-12-5-update-notes",
+   "ver": "12.5",
+   "why": "Royal Hippo, Neon Pow and Pow MK2 reload slower."
+  },
+  "12_5_robot_buffs": {
+   "body": "Typhon Aegis 60,000 to 75,000. Scorpion durability 201,000 to 220,000. Shenlou Aegis per blink 40,000 to 50,000. Dagon Aegis 90,000 to 100,000. Lynx speed 62 to 65 km/h. Imugi damage bonus 5 to 10%, speed 50 to 52. Curie ability durability 150 to 155%. Invader durability 427,700 to 450,000, Incursion 6000 to 7500. Vector Event Horizon gets minus 50% acceleration while active (no before value given). Also Ochokochi, Ares, Blitz.",
+   "draft": false,
+   "head": "Robot buffs: Typhon, Scorpion, Shenlou, Dagon, Lynx, Imugi, Curie, Invader and more",
+   "hit": true,
+   "ts": 1796084973125,
+   "url": "https://warrobots.com/news/1002-war-robots-12-5-update-notes",
+   "ver": "12.5",
+   "why": "Buffs land on your Typhon, Scorpion MK2, Noir Shenlou MK2, Frozen Dagon MK2, Baihu Lynx MK2, Ardent Imugi, Curie and Arachnid Invader MK2."
+  },
+  "12_5_shoggoth": {
+   "body": "Durability 300,000 to 250,000. Aegis capacity 162,000 to 100,000, regeneration 8100 to 6000. Built in weapon 35,000 to 40,250 per particle. Tracking Shot duration 7 to 2 s.",
+   "draft": false,
+   "head": "Shoggoth durability and Aegis cut",
+   "hit": true,
+   "ts": 1796084973125,
+   "url": "https://warrobots.com/news/1002-war-robots-12-5-update-notes",
+   "ver": "12.5",
+   "why": "Void Shoggoth MK2 loses durability and Aegis, built in gun hits harder."
+  },
+  "12_5_snipers_needles": {
+   "body": "Voonith family projectile speed 1000 to 700 m/s, shot interval 0.8 to 2.2 s, ammo 13 to 10, damage Voonith 7,500 to 8,438. Velos 900 to 810, Machaira 1350 to 1215, Basileus 1800 to 1620, reload 5 to 7 s.",
+   "draft": false,
+   "head": "Voonith, Urhag, Shantak and Velos family changes",
+   "hit": true,
+   "ts": 1796084973125,
+   "url": "https://warrobots.com/news/1002-war-robots-12-5-update-notes",
+   "ver": "12.5",
+   "why": "Your Voonith and Velos copies are affected."
+  },
+  "12_5_titans": {
+   "body": "Atlas Ascension Absorber duration 7 to 5 s, max durability bonus 150,000 to 120,000. Bjorn built in weapon 30,000 to 19,500, Aegis 380,000 to 150,000. Chasm and Void shot interval 0.8 to 0.7 s, damage 1300 to 995. Furnace 1925 to 1310, Torch 1540 to 870. Discordia 1364 to 1566.",
+   "draft": false,
+   "head": "Titan changes: Atlas, Bjorn, Chasm and Void",
+   "hit": true,
+   "ts": 1796084973125,
+   "url": "https://warrobots.com/news/1002-war-robots-12-5-update-notes",
+   "ver": "12.5",
+   "why": "Your Bjorn and Atlas are nerfed, and Atlas's Chasm and Void hit less per shot."
+  },
+  "12_5_weapon_buffs": {
+   "body": "Splinter, Shatter, Brisant up and reload 5 to 4 s. Claw 5125 to 5381, Jaw 7700 to 8025, Talon 10250 to 10762, reload 5 to 4 s. Hazard 4500 to 4956, Decay 5994 to 6608. Labrys 2346 to 2,933. Spike 15,000 to 17,850. Yeoje 1317 to 1507, Hwangje 1594 to 2010. Toxin 297 to 313, Venom 446 to 469. Leiming and Fengbao family up, reload 10 to 9 s.",
+   "draft": false,
+   "head": "Weapon buffs: shotguns, rockets, radiation and more",
+   "hit": true,
+   "ts": 1796084973125,
+   "url": "https://warrobots.com/news/1002-war-robots-12-5-update-notes",
+   "ver": "12.5",
+   "why": "Buffs reach your Cruel Claw, Hazard, Labrys, Spike, Ardent Yeoje and Prototype Toxin."
+  },
+  "general_gift_codes": {
+   "body": "The MY.GAMES support article says gift codes are redeemed in the Gift Codes tab of the War Robots Web Shop at wr.my.games/usegiftcode, by entering your player ID and the code, pressing Activate, then claiming the gift in game. It states there are different code types, including single use codes and codes with an activation limit that expire after a set number of redemptions.",
+   "draft": false,
+   "head": "Official gift code redemption exists",
+   "hit": false,
+   "ts": 1791601501468,
+   "url": "https://support.my.games/wr/account_issues/5199",
+   "ver": "general",
+   "why": ""
+  },
+  "spare_parts_explained_1123": {
+   "body": "Posted 23 November. A Tier 4 robot can be fully upgraded in 47,600 minutes, down from 83,820. Upgrades are described as around 50% faster overall. A 1,500 Spare Parts bundle is in the Shop until 6 December. Discount events and premium speed ups will be adapted, no numbers given.",
+   "draft": false,
+   "head": "Spare Parts explained",
+   "hit": true,
+   "ts": 1796084973125,
+   "url": "https://warrobots.com/news/1006-spare-parts-explained",
+   "ver": "12.5",
+   "why": "Changes how fast your MK2 robots and weapons can be upgraded."
+  }
+ },
+ "intel_meta": {
+  "meta": {
+   "ok": true,
+   "ts": 1796086800000,
+   "ver": "12.5"
+  }
+ },
+ "inventory": {
+  "gear_1130": {
+   "drones": [
+    {
+     "copies": "4",
+     "lvl": "1",
+     "name": "Showdown",
+     "slot": "Drone"
+    },
+    {
+     "copies": "4",
+     "lvl": "1",
+     "name": "Scales",
+     "slot": "Drone"
+    },
+    {
+     "copies": "6",
+     "lvl": "1",
+     "name": "Glider",
+     "slot": "Drone"
+    },
+    {
+     "copies": "3",
+     "lvl": "1",
+     "name": "Kestrel",
+     "slot": "Drone"
+    },
+    {
+     "copies": "3",
+     "lvl": "1",
+     "name": "Moderator",
+     "slot": "Drone"
+    },
+    {
+     "copies": "5",
+     "lvl": "1",
+     "name": "Daltokki",
+     "slot": "Drone"
+    },
+    {
+     "copies": "5",
+     "lvl": "1",
+     "name": "Myla",
+     "slot": "Drone"
+    },
+    {
+     "copies": "2",
+     "lvl": "1",
+     "name": "Pascal",
+     "slot": "Drone"
+    },
+    {
+     "copies": "5",
+     "lvl": "1",
+     "name": "Qingting",
+     "slot": "Drone"
+    },
+    {
+     "copies": "1",
+     "lvl": "2",
+     "name": "Chongue",
+     "slot": "Drone"
+    },
+    {
+     "copies": "3",
+     "lvl": "1",
+     "name": "Chongue",
+     "slot": "Drone"
+    },
+    {
+     "copies": "2",
+     "lvl": "",
+     "name": "Defender",
+     "slot": "Drone"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Nebula",
+     "slot": "Drone"
+    },
+    {
+     "copies": "3",
+     "lvl": "1",
+     "name": "Wave",
+     "slot": "Drone"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Webby",
+     "slot": "Drone"
+    },
+    {
+     "copies": "5",
+     "lvl": "1",
+     "name": "Hiruko",
+     "slot": "Drone"
+    },
+    {
+     "copies": "4",
+     "lvl": "1",
+     "name": "Freezo",
+     "slot": "Drone"
+    },
+    {
+     "copies": "3",
+     "lvl": "1",
+     "name": "Beak",
+     "slot": "Drone"
+    },
+    {
+     "copies": "?",
+     "lvl": "1",
+     "name": "Reviver",
+     "slot": "Drone"
+    },
+    {
+     "copies": "1",
+     "lvl": "2",
+     "name": "Prena",
+     "slot": "Drone"
+    },
+    {
+     "copies": "1",
+     "lvl": "5",
+     "name": "Prena",
+     "slot": "Drone"
+    },
+    {
+     "copies": "5",
+     "lvl": "1",
+     "name": "Solar",
+     "slot": "Drone"
+    },
+    {
+     "copies": "2",
+     "lvl": "?",
+     "name": "Scarabeus",
+     "slot": "Drone"
+    },
+    {
+     "copies": "2",
+     "lvl": "1",
+     "name": "Kocho",
+     "slot": "Drone"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Lar",
+     "slot": "Drone"
+    },
+    {
+     "copies": "2",
+     "lvl": "1",
+     "name": "Shal",
+     "slot": "Drone"
+    },
+    {
+     "copies": "4",
+     "lvl": "1",
+     "name": "Seeker",
+     "slot": "Drone"
+    },
+    {
+     "copies": "1",
+     "lvl": "4",
+     "name": "Scourveil",
+     "slot": "Drone"
+    },
+    {
+     "copies": "1",
+     "lvl": "2",
+     "name": "Whiteout",
+     "slot": "Drone"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Object",
+     "slot": "Drone"
+    },
+    {
+     "copies": "?",
+     "lvl": "1",
+     "name": "Paralysis",
+     "slot": "Drone"
+    }
+   ],
+   "src": "stripped inventory screenshots, 30 Nov 2026",
+   "titans": [
+    {
+     "copies": "",
+     "lvl": "40",
+     "name": "Sirocco",
+     "slot": "Titan"
+    },
+    {
+     "copies": "",
+     "lvl": "5",
+     "name": "Rook",
+     "slot": "Titan"
+    },
+    {
+     "copies": "",
+     "lvl": "91",
+     "name": "Atlas",
+     "slot": "Titan"
+    },
+    {
+     "copies": "",
+     "lvl": "40",
+     "name": "Bjorn",
+     "slot": "Titan"
+    },
+    {
+     "copies": "",
+     "lvl": "3",
+     "name": "Luchador",
+     "slot": "Titan"
+    },
+    {
+     "copies": "",
+     "lvl": "3",
+     "name": "Minos",
+     "slot": "Titan"
+    },
+    {
+     "copies": "",
+     "lvl": "3",
+     "name": "Bersagliere",
+     "slot": "Titan"
+    },
+    {
+     "copies": "",
+     "lvl": "14",
+     "name": "Devourer",
+     "slot": "Titan"
+    },
+    {
+     "copies": "",
+     "lvl": "3",
+     "name": "Aether",
+     "slot": "Titan"
+    },
+    {
+     "copies": "",
+     "lvl": "10",
+     "name": "Newton",
+     "slot": "Titan"
+    },
+    {
+     "copies": "",
+     "lvl": "3",
+     "name": "Indra",
+     "slot": "Titan"
+    },
+    {
+     "copies": "",
+     "lvl": "3",
+     "name": "Princeps",
+     "slot": "Titan"
+    },
+    {
+     "copies": "",
+     "lvl": "28",
+     "name": "Ao Ming",
+     "slot": "Titan"
+    },
+    {
+     "copies": "",
+     "lvl": "7",
+     "name": "Nodens",
+     "slot": "Titan"
+    },
+    {
+     "copies": "",
+     "lvl": "3",
+     "name": "Mauler",
+     "slot": "Titan"
+    },
+    {
+     "copies": "",
+     "lvl": "",
+     "name": "Kid",
+     "slot": "Titan"
+    }
+   ],
+   "ts": 1796085022473,
+   "weapons": [
+    {
+     "copies": "2",
+     "lvl": "4",
+     "name": "Sport Howler",
+     "slot": "L"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Sport Howler",
+     "slot": "L"
+    },
+    {
+     "copies": "8",
+     "lvl": "4",
+     "name": "Neon Pow",
+     "slot": "L"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Omen Lumen-L MK2",
+     "slot": "L"
+    },
+    {
+     "copies": "1",
+     "lvl": "6",
+     "name": "Omen Lumen-L",
+     "slot": "L"
+    },
+    {
+     "copies": "2",
+     "lvl": "6",
+     "name": "Blaze Elox",
+     "slot": "L"
+    },
+    {
+     "copies": "3",
+     "lvl": "1",
+     "name": "Mesmer-L MK2",
+     "slot": "L"
+    },
+    {
+     "copies": "2",
+     "lvl": "1",
+     "name": "Iaraghi-L MK2",
+     "slot": "L"
+    },
+    {
+     "copies": "1",
+     "lvl": "5",
+     "name": "Iaraghi-L",
+     "slot": "L"
+    },
+    {
+     "copies": "2",
+     "lvl": "1",
+     "name": "Iaraghi-L",
+     "slot": "L"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Lumen-L MK2",
+     "slot": "L"
+    },
+    {
+     "copies": "1",
+     "lvl": "5",
+     "name": "Lumen-L",
+     "slot": "L"
+    },
+    {
+     "copies": "5",
+     "lvl": "5",
+     "name": "Harmattan-L",
+     "slot": "L"
+    },
+    {
+     "copies": "2",
+     "lvl": "1",
+     "name": "Harmattan-L",
+     "slot": "L"
+    },
+    {
+     "copies": "2",
+     "lvl": "3",
+     "name": "Voonith",
+     "slot": "L"
+    },
+    {
+     "copies": "2",
+     "lvl": "9",
+     "name": "Celsius",
+     "slot": "L"
+    },
+    {
+     "copies": "4",
+     "lvl": "7",
+     "name": "Celsius",
+     "slot": "L"
+    },
+    {
+     "copies": "1",
+     "lvl": "8",
+     "name": "Velos",
+     "slot": "L"
+    },
+    {
+     "copies": "2",
+     "lvl": "4",
+     "name": "Velos",
+     "slot": "L"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Velos",
+     "slot": "L"
+    },
+    {
+     "copies": "3",
+     "lvl": "4",
+     "name": "Neon Velos",
+     "slot": "L"
+    },
+    {
+     "copies": "3",
+     "lvl": "1",
+     "name": "Neon Velos",
+     "slot": "L"
+    },
+    {
+     "copies": "3",
+     "lvl": "5",
+     "name": "Royal Hippo",
+     "slot": "L"
+    },
+    {
+     "copies": "4",
+     "lvl": "4",
+     "name": "Tiger Scatter",
+     "slot": "L"
+    },
+    {
+     "copies": "6",
+     "lvl": "1",
+     "name": "Blaze Gladius",
+     "slot": "L"
+    },
+    {
+     "copies": "2",
+     "lvl": "4",
+     "name": "Prototype Toxin",
+     "slot": "L"
+    },
+    {
+     "copies": "2",
+     "lvl": "1",
+     "name": "Gladius MK2",
+     "slot": "L"
+    },
+    {
+     "copies": "3",
+     "lvl": "1",
+     "name": "Gladius",
+     "slot": "L"
+    },
+    {
+     "copies": "3",
+     "lvl": "5",
+     "name": "Freedom Cudgel",
+     "slot": "L"
+    },
+    {
+     "copies": "1",
+     "lvl": "4",
+     "name": "Elox",
+     "slot": "L"
+    },
+    {
+     "copies": "2",
+     "lvl": "1",
+     "name": "Pow MK2",
+     "slot": "L"
+    },
+    {
+     "copies": "2",
+     "lvl": "1",
+     "name": "Steel Hedjet MK2",
+     "slot": "L"
+    },
+    {
+     "copies": "4",
+     "lvl": "1",
+     "name": "Steel Hedjet",
+     "slot": "L"
+    },
+    {
+     "copies": "2",
+     "lvl": "3",
+     "name": "Hedjet",
+     "slot": "L"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Gangil MK2",
+     "slot": "L"
+    },
+    {
+     "copies": "1",
+     "lvl": "5",
+     "name": "Gangil",
+     "slot": "L"
+    },
+    {
+     "copies": "4",
+     "lvl": "3",
+     "name": "Gangil",
+     "slot": "L"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Smite MK2",
+     "slot": "L"
+    },
+    {
+     "copies": "3",
+     "lvl": "4",
+     "name": "Smite",
+     "slot": "L"
+    },
+    {
+     "copies": "2",
+     "lvl": "5",
+     "name": "Howler",
+     "slot": "L"
+    },
+    {
+     "copies": "2",
+     "lvl": "5",
+     "name": "Aramis",
+     "slot": "L"
+    },
+    {
+     "copies": "4",
+     "lvl": "3",
+     "name": "Morana",
+     "slot": "L"
+    },
+    {
+     "copies": "3",
+     "lvl": "1",
+     "name": "Shifang",
+     "slot": "L"
+    },
+    {
+     "copies": "7",
+     "lvl": "3",
+     "name": "Frozen Tamer",
+     "slot": "L"
+    },
+    {
+     "copies": "2",
+     "lvl": "1",
+     "name": "Frozen Tamer",
+     "slot": "L"
+    },
+    {
+     "copies": "2",
+     "lvl": "1",
+     "name": "Unknown Splinter",
+     "slot": "L"
+    },
+    {
+     "copies": "2",
+     "lvl": "3",
+     "name": "Tamer",
+     "slot": "L"
+    },
+    {
+     "copies": "1",
+     "lvl": "3",
+     "name": "Trickster",
+     "slot": "L"
+    },
+    {
+     "copies": "6",
+     "lvl": "3",
+     "name": "Splinter",
+     "slot": "L"
+    },
+    {
+     "copies": "3",
+     "lvl": "3",
+     "name": "Ksiphos",
+     "slot": "L"
+    },
+    {
+     "copies": "5",
+     "lvl": "5",
+     "name": "Scatter",
+     "slot": "L"
+    },
+    {
+     "copies": "1",
+     "lvl": "6",
+     "name": "Kramola",
+     "slot": "L"
+    },
+    {
+     "copies": "3",
+     "lvl": "4",
+     "name": "Eldritch Blight",
+     "slot": "L"
+    },
+    {
+     "copies": "5",
+     "lvl": "3",
+     "name": "Eldritch Blight",
+     "slot": "L"
+    },
+    {
+     "copies": "1",
+     "lvl": "5",
+     "name": "Cudgel",
+     "slot": "L"
+    },
+    {
+     "copies": "2",
+     "lvl": "4",
+     "name": "Cudgel",
+     "slot": "L"
+    },
+    {
+     "copies": "2",
+     "lvl": "3",
+     "name": "Blight",
+     "slot": "L"
+    },
+    {
+     "copies": "2",
+     "lvl": "3",
+     "name": "Toxin",
+     "slot": "L"
+    },
+    {
+     "copies": "1",
+     "lvl": "8",
+     "name": "Quarker",
+     "slot": "L"
+    },
+    {
+     "copies": "1",
+     "lvl": "5",
+     "name": "Quarker",
+     "slot": "L"
+    },
+    {
+     "copies": "1",
+     "lvl": "4",
+     "name": "Rime",
+     "slot": "L"
+    },
+    {
+     "copies": "1",
+     "lvl": "4",
+     "name": "Blaze",
+     "slot": "L"
+    },
+    {
+     "copies": "3",
+     "lvl": "3",
+     "name": "Blaze",
+     "slot": "L"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Snaer",
+     "slot": "L"
+    },
+    {
+     "copies": "2",
+     "lvl": "1",
+     "name": "Gust MK2",
+     "slot": "L"
+    },
+    {
+     "copies": "12",
+     "lvl": "5",
+     "name": "Pinata",
+     "slot": "L"
+    },
+    {
+     "copies": "2",
+     "lvl": "5",
+     "name": "Magnum",
+     "slot": "L"
+    },
+    {
+     "copies": "6",
+     "lvl": "1",
+     "name": "Noricum MK2",
+     "slot": "L"
+    },
+    {
+     "copies": "12",
+     "lvl": "5",
+     "name": "Pin",
+     "slot": "L"
+    },
+    {
+     "copies": "31",
+     "lvl": "1",
+     "name": "Punisher",
+     "slot": "L"
+    },
+    {
+     "copies": "3",
+     "lvl": "1",
+     "name": "Omen Lumen-M MK2",
+     "slot": "M"
+    },
+    {
+     "copies": "1",
+     "lvl": "5",
+     "name": "Omen Harmattan-M",
+     "slot": "M"
+    },
+    {
+     "copies": "1",
+     "lvl": "3",
+     "name": "Omen Harmattan-M",
+     "slot": "M"
+    },
+    {
+     "copies": "1",
+     "lvl": "6",
+     "name": "Neon Bash",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "8",
+     "name": "Mesmer-M",
+     "slot": "M"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Mesmer-M",
+     "slot": "M"
+    },
+    {
+     "copies": "1",
+     "lvl": "8",
+     "name": "Iaraghi-M",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "1",
+     "name": "Iaraghi-M",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "8",
+     "name": "Lumen-M",
+     "slot": "M"
+    },
+    {
+     "copies": "1",
+     "lvl": "7",
+     "name": "Harmattan-M",
+     "slot": "M"
+    },
+    {
+     "copies": "3",
+     "lvl": "6",
+     "name": "Harmattan-M",
+     "slot": "M"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Urhag MK2",
+     "slot": "M"
+    },
+    {
+     "copies": "6",
+     "lvl": "5",
+     "name": "Urhag",
+     "slot": "M"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Void Urhag MK2",
+     "slot": "M"
+    },
+    {
+     "copies": "1",
+     "lvl": "9",
+     "name": "Blaze Fahrenheit",
+     "slot": "M"
+    },
+    {
+     "copies": "1",
+     "lvl": "9",
+     "name": "Fahrenheit",
+     "slot": "M"
+    },
+    {
+     "copies": "4",
+     "lvl": "5",
+     "name": "Fahrenheit",
+     "slot": "M"
+    },
+    {
+     "copies": "6",
+     "lvl": "1",
+     "name": "Neon Machaira",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "1",
+     "name": "Machaira MK2",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "10",
+     "name": "Machaira",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "1",
+     "name": "Machaira",
+     "slot": "M"
+    },
+    {
+     "copies": "3",
+     "lvl": "3",
+     "name": "Royal Kroko",
+     "slot": "M"
+    },
+    {
+     "copies": "4",
+     "lvl": "1",
+     "name": "Techno Atomizer MK2",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "5",
+     "name": "Freedom Mace",
+     "slot": "M"
+    },
+    {
+     "copies": "7",
+     "lvl": "3",
+     "name": "Freedom Mace",
+     "slot": "M"
+    },
+    {
+     "copies": "5",
+     "lvl": "5",
+     "name": "Fatal Havoc",
+     "slot": "M"
+    },
+    {
+     "copies": "3",
+     "lvl": "1",
+     "name": "Fatal Havoc",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "5",
+     "name": "Murix",
+     "slot": "M"
+    },
+    {
+     "copies": "1",
+     "lvl": "7",
+     "name": "G.A.S.",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "4",
+     "name": "G.A.S.",
+     "slot": "M"
+    },
+    {
+     "copies": "1",
+     "lvl": "5",
+     "name": "Growler",
+     "slot": "M"
+    },
+    {
+     "copies": "3",
+     "lvl": "3",
+     "name": "Growler",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "1",
+     "name": "Discipline MK2",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "4",
+     "name": "Discipline",
+     "slot": "M"
+    },
+    {
+     "copies": "3",
+     "lvl": "3",
+     "name": "Porthos",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "6",
+     "name": "Chione",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "9",
+     "name": "Noir Leiming",
+     "slot": "M"
+    },
+    {
+     "copies": "3",
+     "lvl": "4",
+     "name": "Leiming",
+     "slot": "M"
+    },
+    {
+     "copies": "1",
+     "lvl": "4",
+     "name": "Unknown Shatter",
+     "slot": "M"
+    },
+    {
+     "copies": "4",
+     "lvl": "3",
+     "name": "Unknown Shatter",
+     "slot": "M"
+    },
+    {
+     "copies": "1",
+     "lvl": "4",
+     "name": "Damper",
+     "slot": "M"
+    },
+    {
+     "copies": "1",
+     "lvl": "3",
+     "name": "Deceiver",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "8",
+     "name": "Shatter",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "3",
+     "name": "Shatter",
+     "slot": "M"
+    },
+    {
+     "copies": "3",
+     "lvl": "4",
+     "name": "Quicksand Labrys",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "1",
+     "name": "Quicksand Labrys",
+     "slot": "M"
+    },
+    {
+     "copies": "3",
+     "lvl": "6",
+     "name": "Hurricane",
+     "slot": "M"
+    },
+    {
+     "copies": "4",
+     "lvl": "4",
+     "name": "Labrys",
+     "slot": "M"
+    },
+    {
+     "copies": "1",
+     "lvl": "4",
+     "name": "Spike",
+     "slot": "M"
+    },
+    {
+     "copies": "3",
+     "lvl": "3",
+     "name": "Yeoje",
+     "slot": "M"
+    },
+    {
+     "copies": "4",
+     "lvl": "4",
+     "name": "Ardent Yeoje",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "3",
+     "name": "Ardent Yeoje",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "5",
+     "name": "Jaw",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "3",
+     "name": "Spirit Razdor",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "5",
+     "name": "Razdor",
+     "slot": "M"
+    },
+    {
+     "copies": "3",
+     "lvl": "5",
+     "name": "Mace",
+     "slot": "M"
+    },
+    {
+     "copies": "3",
+     "lvl": "3",
+     "name": "Hazard",
+     "slot": "M"
+    },
+    {
+     "copies": "1",
+     "lvl": "4",
+     "name": "Havoc",
+     "slot": "M"
+    },
+    {
+     "copies": "4",
+     "lvl": "3",
+     "name": "Havoc",
+     "slot": "M"
+    },
+    {
+     "copies": "6",
+     "lvl": "4",
+     "name": "Cryptic Hazard",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "5",
+     "name": "Venom",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "8",
+     "name": "Atomizer",
+     "slot": "M"
+    },
+    {
+     "copies": "1",
+     "lvl": "2",
+     "name": "ULTIMATE Corona",
+     "slot": "M"
+    },
+    {
+     "copies": "6",
+     "lvl": "1",
+     "name": "ULTIMATE Corona",
+     "slot": "M"
+    },
+    {
+     "copies": "1",
+     "lvl": "4",
+     "name": "Weber",
+     "slot": "M"
+    },
+    {
+     "copies": "1",
+     "lvl": "8",
+     "name": "Skadi",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "1",
+     "name": "Shocktrain MK2",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "9",
+     "name": "Storm",
+     "slot": "M"
+    },
+    {
+     "copies": "1",
+     "lvl": "9",
+     "name": "Ballista",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "1",
+     "name": "Taran MK2",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "6",
+     "name": "Tulumbas",
+     "slot": "M"
+    },
+    {
+     "copies": "121",
+     "lvl": "5",
+     "name": "Tulumbas",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "1",
+     "name": "ULTIMATE Orkan MK2",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "12",
+     "name": "ULTIMATE Orkan",
+     "slot": "M"
+    },
+    {
+     "copies": "3",
+     "lvl": "5",
+     "name": "ULTIMATE Orkan",
+     "slot": "M"
+    },
+    {
+     "copies": "1",
+     "lvl": "9",
+     "name": "Orkan",
+     "slot": "M"
+    },
+    {
+     "copies": "2",
+     "lvl": "",
+     "name": "Molot T",
+     "slot": "M"
+    },
+    {
+     "copies": "24",
+     "lvl": "",
+     "name": "Punisher T",
+     "slot": "M"
+    },
+    {
+     "copies": "4",
+     "lvl": "4",
+     "name": "Sport Screamer",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Neon Iaraghi-H",
+     "slot": "H"
+    },
+    {
+     "copies": "3",
+     "lvl": "1",
+     "name": "Neon Boom",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Mesmer-H MK2",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Mesmer-H",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Iaraghi-H MK2",
+     "slot": "H"
+    },
+    {
+     "copies": "4",
+     "lvl": "4",
+     "name": "Iaraghi-H",
+     "slot": "H"
+    },
+    {
+     "copies": "2",
+     "lvl": "1",
+     "name": "Lumen-H MK2",
+     "slot": "H"
+    },
+    {
+     "copies": "2",
+     "lvl": "6",
+     "name": "Lumen-H",
+     "slot": "H"
+    },
+    {
+     "copies": "4",
+     "lvl": "4",
+     "name": "Harmattan-H",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Shantak MK2",
+     "slot": "H"
+    },
+    {
+     "copies": "4",
+     "lvl": "5",
+     "name": "Shantak",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Void Shantak MK2",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "4",
+     "name": "Blaze Kelvin",
+     "slot": "H"
+    },
+    {
+     "copies": "6",
+     "lvl": "4",
+     "name": "Kelvin",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Neon Basileus",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Basileus MK2",
+     "slot": "H"
+    },
+    {
+     "copies": "4",
+     "lvl": "4",
+     "name": "Liodari",
+     "slot": "H"
+    },
+    {
+     "copies": "5",
+     "lvl": "1",
+     "name": "Blaze Pilum",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Pilum MK2",
+     "slot": "H"
+    },
+    {
+     "copies": "2",
+     "lvl": "1",
+     "name": "Pilum",
+     "slot": "H"
+    },
+    {
+     "copies": "6",
+     "lvl": "4",
+     "name": "Freedom Hammer",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Boom MK2",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "4",
+     "name": "Steel Piercer",
+     "slot": "H"
+    },
+    {
+     "copies": "4",
+     "lvl": "3",
+     "name": "Steel Piercer",
+     "slot": "H"
+    },
+    {
+     "copies": "3",
+     "lvl": "1",
+     "name": "Steel Piercer",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Steel Pshent MK2",
+     "slot": "H"
+    },
+    {
+     "copies": "2",
+     "lvl": "3",
+     "name": "Steel Pshent",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Steel Pshent",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "3",
+     "name": "Pshent",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "5",
+     "name": "Leinani",
+     "slot": "H"
+    },
+    {
+     "copies": "4",
+     "lvl": "1",
+     "name": "Leinani",
+     "slot": "H"
+    },
+    {
+     "copies": "2",
+     "lvl": "1",
+     "name": "Kirin MK2",
+     "slot": "H"
+    },
+    {
+     "copies": "5",
+     "lvl": "4",
+     "name": "Kirin",
+     "slot": "H"
+    },
+    {
+     "copies": "3",
+     "lvl": "5",
+     "name": "Screamer",
+     "slot": "H"
+    },
+    {
+     "copies": "4",
+     "lvl": "1",
+     "name": "Dune MK2",
+     "slot": "H"
+    },
+    {
+     "copies": "3",
+     "lvl": "3",
+     "name": "Dune",
+     "slot": "H"
+    },
+    {
+     "copies": "3",
+     "lvl": "6",
+     "name": "Athos",
+     "slot": "H"
+    },
+    {
+     "copies": "5",
+     "lvl": "3",
+     "name": "Athos",
+     "slot": "H"
+    },
+    {
+     "copies": "2",
+     "lvl": "6",
+     "name": "Jotunn",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "9",
+     "name": "Noir Fengbao",
+     "slot": "H"
+    },
+    {
+     "copies": "2",
+     "lvl": "4",
+     "name": "Noir Fengbao",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "3",
+     "name": "Fengbao",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "3",
+     "name": "Subduer",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "6",
+     "name": "Brisant",
+     "slot": "H"
+    },
+    {
+     "copies": "2",
+     "lvl": "3",
+     "name": "Brisant",
+     "slot": "H"
+    },
+    {
+     "copies": "2",
+     "lvl": "4",
+     "name": "Cestus",
+     "slot": "H"
+    },
+    {
+     "copies": "4",
+     "lvl": "4",
+     "name": "Retro Reaper",
+     "slot": "H"
+    },
+    {
+     "copies": "3",
+     "lvl": "1",
+     "name": "Retro Reaper",
+     "slot": "H"
+    },
+    {
+     "copies": "4",
+     "lvl": "4",
+     "name": "Reaper",
+     "slot": "H"
+    },
+    {
+     "copies": "4",
+     "lvl": "1",
+     "name": "Stellar Prisma",
+     "slot": "H"
+    },
+    {
+     "copies": "3",
+     "lvl": "4",
+     "name": "Baihu Stake",
+     "slot": "H"
+    },
+    {
+     "copies": "3",
+     "lvl": "5",
+     "name": "Spirit Smuta",
+     "slot": "H"
+    },
+    {
+     "copies": "5",
+     "lvl": "1",
+     "name": "Hwangje",
+     "slot": "H"
+    },
+    {
+     "copies": "5",
+     "lvl": "1",
+     "name": "Ardent Hwangje",
+     "slot": "H"
+    },
+    {
+     "copies": "?",
+     "lvl": "3",
+     "name": "Talon",
+     "slot": "H"
+    },
+    {
+     "copies": "?",
+     "lvl": "5",
+     "name": "Cruel Talon",
+     "slot": "H"
+    },
+    {
+     "copies": "?",
+     "lvl": "1",
+     "name": "Cruel Talon",
+     "slot": "H"
+    },
+    {
+     "copies": "?",
+     "lvl": "4",
+     "name": "Unknown Decay",
+     "slot": "H"
+    },
+    {
+     "copies": "?",
+     "lvl": "4",
+     "name": "Smuta",
+     "slot": "H"
+    },
+    {
+     "copies": "3",
+     "lvl": "3",
+     "name": "Hammer",
+     "slot": "H"
+    },
+    {
+     "copies": "5",
+     "lvl": "5",
+     "name": "Decay",
+     "slot": "H"
+    },
+    {
+     "copies": "2",
+     "lvl": "5",
+     "name": "Nucleon",
+     "slot": "H"
+    },
+    {
+     "copies": "2",
+     "lvl": "3",
+     "name": "Bane",
+     "slot": "H"
+    },
+    {
+     "copies": "4",
+     "lvl": "3",
+     "name": "Prisma",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Calamity MK2",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "3",
+     "name": "Thermite",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "4",
+     "name": "Tempest",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "3",
+     "name": "Gauss",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "4",
+     "name": "Hel",
+     "slot": "H"
+    },
+    {
+     "copies": "2",
+     "lvl": "1",
+     "name": "Chimera",
+     "slot": "H"
+    },
+    {
+     "copies": "2",
+     "lvl": "",
+     "name": "Zenit MK2",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "",
+     "name": "Nashorn MK2",
+     "slot": "H"
+    },
+    {
+     "copies": "2",
+     "lvl": "",
+     "name": "Trident",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "",
+     "name": "Thunder MK2",
+     "slot": "H"
+    },
+    {
+     "copies": "17",
+     "lvl": "",
+     "name": "Thunder",
+     "slot": "H"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Barq-B",
+     "slot": "Titan"
+    },
+    {
+     "copies": "1",
+     "lvl": "5",
+     "name": "Torch",
+     "slot": "Titan"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Equalizer",
+     "slot": "Titan"
+    },
+    {
+     "copies": "1",
+     "lvl": "3",
+     "name": "Tumultus",
+     "slot": "Titan"
+    },
+    {
+     "copies": "2",
+     "lvl": "1",
+     "name": "Tumultus",
+     "slot": "Titan"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Oxy",
+     "slot": "Titan"
+    },
+    {
+     "copies": "7",
+     "lvl": "",
+     "name": "Retaliator",
+     "slot": "Titan"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Furnace",
+     "slot": "Titan"
+    },
+    {
+     "copies": "1",
+     "lvl": "2",
+     "name": "Anguisher",
+     "slot": "Titan"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Inferno",
+     "slot": "Titan"
+    },
+    {
+     "copies": "1",
+     "lvl": "3",
+     "name": "Discordia",
+     "slot": "Titan"
+    },
+    {
+     "copies": "1",
+     "lvl": "1",
+     "name": "Discordia",
+     "slot": "Titan"
+    },
+    {
+     "copies": "1",
+     "lvl": "6",
+     "name": "Tonans",
+     "slot": "Titan"
+    },
+    {
+     "copies": "1",
+     "lvl": "11",
+     "name": "Gargantua",
+     "slot": "Titan"
+    },
+    {
+     "copies": "1",
+     "lvl": "6",
+     "name": "Striker",
+     "slot": "Titan"
+    },
+    {
+     "copies": "7",
+     "lvl": "",
+     "name": "Vengeance",
+     "slot": "Titan"
+    }
+   ]
+  },
+  "robots_1130": {
+   "robots": [
+    {
+     "ability": "Sunstorm",
+     "hangar": "H1",
+     "hp": "199900",
+     "lvl": "1",
+     "name": "Samjok MK2",
+     "spd": "69",
+     "spec": "5/5 SABOTEUR"
+    },
+    {
+     "ability": "Veil",
+     "hangar": "H1",
+     "hp": "215900",
+     "lvl": "1",
+     "name": "Ravager MK2",
+     "spd": "45",
+     "spec": "5/5 DAMAGE DEALER"
+    },
+    {
+     "ability": "Unbound Protocol",
+     "hangar": "H1",
+     "hp": "239900",
+     "lvl": "1",
+     "name": "Vulcan MK2",
+     "spd": "55",
+     "spec": "5/5 DAMAGE DEALER"
+    },
+    {
+     "ability": "",
+     "hangar": "H1",
+     "hp": "",
+     "lvl": "1",
+     "name": "Frozen Dagon MK2",
+     "spd": "",
+     "spec": ""
+    },
+    {
+     "ability": "Sirocco Field",
+     "hangar": "H1",
+     "hp": "207900",
+     "lvl": "1",
+     "name": "Anaksor MK2",
+     "spd": "58",
+     "spec": "5/5 RAIDER"
+    },
+    {
+     "ability": "Mastermind",
+     "hangar": "",
+     "hp": "154400",
+     "lvl": "2",
+     "name": "Dux MK2",
+     "spd": "50",
+     "spec": "5/5 DEFENSE"
+    },
+    {
+     "ability": "Chain Blink",
+     "hangar": "",
+     "hp": "193600",
+     "lvl": "1",
+     "name": "Noir Shenlou MK2",
+     "spd": "65",
+     "spec": "5/5 SABOTEUR"
+    },
+    {
+     "ability": "Flashing Escape",
+     "hangar": "",
+     "hp": "331100",
+     "lvl": "1",
+     "name": "Bagliore MK2",
+     "spd": "35",
+     "spec": "4/5 DAMAGE DEALER"
+    },
+    {
+     "ability": "Line Of Sight",
+     "hangar": "",
+     "hp": "199900",
+     "lvl": "1",
+     "name": "Void Shoggoth MK2",
+     "spd": "43",
+     "spec": "5/5 DAMAGE DEALER"
+    },
+    {
+     "ability": "Sandstorm",
+     "hangar": "",
+     "hp": "291900",
+     "lvl": "1",
+     "name": "Teth MK2",
+     "spd": "46",
+     "spec": "5/5 ATTACK"
+    },
+    {
+     "ability": "Repairing Cover",
+     "hangar": "",
+     "hp": "169400",
+     "lvl": "1",
+     "name": "Demeter MK2",
+     "spd": "58",
+     "spec": "5/5 SUPPORT"
+    },
+    {
+     "ability": "Ferocity",
+     "hangar": "",
+     "hp": "140800",
+     "lvl": "1",
+     "name": "Baihu Lynx MK2",
+     "spd": "65",
+     "spec": "5/5 SABOTEUR"
+    },
+    {
+     "ability": "Flakstorm",
+     "hangar": "",
+     "hp": "227900",
+     "lvl": "1",
+     "name": "Hastatus MK2",
+     "spd": "59",
+     "spec": "5/5 DEFENSE"
+    },
+    {
+     "ability": "Event Horizon",
+     "hangar": "",
+     "hp": "319900",
+     "lvl": "1",
+     "name": "Vector MK2",
+     "spd": "50",
+     "spec": "5/5 BRAWLER"
+    },
+    {
+     "ability": "Backstab",
+     "hangar": "",
+     "hp": "176000",
+     "lvl": "1",
+     "name": "Scorpion MK2",
+     "spd": "64",
+     "spec": "5/5 SABOTEUR"
+    },
+    {
+     "ability": "Shapeshift",
+     "hangar": "",
+     "hp": "196000",
+     "lvl": "1",
+     "name": "Fenrir MK2",
+     "spd": "53",
+     "spec": "5/5 BRAWLER"
+    },
+    {
+     "ability": "Incursion",
+     "hangar": "",
+     "hp": "395890",
+     "lvl": "1",
+     "name": "Arachnid Invader MK2",
+     "spd": "48",
+     "spec": "2/4 BASE"
+    },
+    {
+     "ability": "Descend",
+     "hangar": "",
+     "hp": "146600",
+     "lvl": "1",
+     "name": "ULTIMATE Spectre MK2",
+     "spd": "53",
+     "spec": "5/5 DAMAGE DEALER"
+    },
+    {
+     "ability": "Defensive Absorber",
+     "hangar": "",
+     "hp": "439900",
+     "lvl": "1",
+     "name": "Ammit MK2",
+     "spd": "35",
+     "spec": "5/5 TANK"
+    },
+    {
+     "ability": "Swarm",
+     "hangar": "",
+     "hp": "263900",
+     "lvl": "1",
+     "name": "Dedopali MK2",
+     "spd": "50",
+     "spec": "3/5 ENGINEER"
+    },
+    {
+     "ability": "Siege Link",
+     "hangar": "",
+     "hp": "154400",
+     "lvl": "2",
+     "name": "Nuo MK2",
+     "spd": "55",
+     "spec": "5/5 DAMAGE DEALER"
+    },
+    {
+     "ability": "Abyss",
+     "hangar": "",
+     "hp": "281490",
+     "lvl": "1",
+     "name": "Martian Nekton MK2",
+     "spd": "55",
+     "spec": "5/5 RAIDER"
+    },
+    {
+     "ability": "Atom",
+     "hangar": "",
+     "hp": "215900",
+     "lvl": "1",
+     "name": "Shell MK2",
+     "spd": "48",
+     "spec": "5/5 BRAWLER"
+    },
+    {
+     "ability": "",
+     "hangar": "",
+     "hp": "",
+     "lvl": "1",
+     "name": "Fang MK2",
+     "spd": "",
+     "spec": ""
+    },
+    {
+     "ability": "",
+     "hangar": "",
+     "hp": "87000",
+     "lvl": "",
+     "name": "Destrier MK2",
+     "spd": "58",
+     "spec": ""
+    },
+    {
+     "ability": "Blackout V2.0",
+     "hangar": "",
+     "hp": "118800",
+     "lvl": "6 or 8?",
+     "name": "Typhon",
+     "spd": "54",
+     "spec": "0/5 DAMAGE DEALER"
+    },
+    {
+     "ability": "Incursion",
+     "hangar": "",
+     "hp": "191700",
+     "lvl": "2",
+     "name": "Invader",
+     "spd": "41",
+     "spec": "0/4 BASE"
+    },
+    {
+     "ability": "Shield Surge",
+     "hangar": "",
+     "hp": "63200",
+     "lvl": "2",
+     "name": "Dagon",
+     "spd": "47",
+     "spec": "0/4 BASE"
+    },
+    {
+     "ability": "Abyss",
+     "hangar": "",
+     "hp": "128000",
+     "lvl": "1",
+     "name": "Nekton",
+     "spd": "45",
+     "spec": "0/4 BASE"
+    },
+    {
+     "ability": "Glance",
+     "hangar": "",
+     "hp": "120000",
+     "lvl": "5",
+     "name": "ULTIMATE Rayker",
+     "spd": "59",
+     "spec": "0/5 DAMAGE DEALER"
+    },
+    {
+     "ability": "Descend",
+     "hangar": "",
+     "hp": "77600",
+     "lvl": "2",
+     "name": "ULTIMATE Spectre",
+     "spd": "38",
+     "spec": "0/4 BASE"
+    },
+    {
+     "ability": "Sandcloak",
+     "hangar": "",
+     "hp": "117200",
+     "lvl": "",
+     "name": "Fang",
+     "spd": "57",
+     "spec": "0/4 BASE"
+    },
+    {
+     "ability": "Unbound Protocol",
+     "hangar": "",
+     "hp": "120000",
+     "lvl": "1",
+     "name": "Vulcan",
+     "spd": "50",
+     "spec": "0/4 BASE"
+    },
+    {
+     "ability": "Glance",
+     "hangar": "",
+     "hp": "149400",
+     "lvl": "7",
+     "name": "Rayker",
+     "spd": "57",
+     "spec": "0/4 BASE"
+    },
+    {
+     "ability": "Battle Breach",
+     "hangar": "",
+     "hp": "136500",
+     "lvl": "8?",
+     "name": "Ardent Imugi",
+     "spd": "48",
+     "spec": "1/5 SUPPORT"
+    },
+    {
+     "ability": "Prime Sight",
+     "hangar": "",
+     "hp": "230200",
+     "lvl": "6?",
+     "name": "Stryx",
+     "spd": "32",
+     "spec": "3/5 DAMAGE DEALER"
+    },
+    {
+     "ability": "Descend",
+     "hangar": "",
+     "hp": "59000",
+     "lvl": "2",
+     "name": "Spectre",
+     "spd": "40",
+     "spec": "0/4 BASE"
+    },
+    {
+     "ability": "Predator Rush",
+     "hangar": "",
+     "hp": "137700",
+     "lvl": "4",
+     "name": "Blaze Rex",
+     "spd": "53",
+     "spec": "5/5 BRAWLER"
+    },
+    {
+     "ability": "Viper Strike",
+     "hangar": "",
+     "hp": "93400",
+     "lvl": "4",
+     "name": "Orochi",
+     "spd": "59",
+     "spec": "0/5 SABOTEUR"
+    },
+    {
+     "ability": "Fortress Link",
+     "hangar": "",
+     "hp": "102700",
+     "lvl": "4",
+     "name": "Lio",
+     "spd": "41",
+     "spec": "3/4 BASE"
+    },
+    {
+     "ability": "Double Jump",
+     "hangar": "",
+     "hp": "119600",
+     "lvl": "4",
+     "name": "Raven",
+     "spd": "44",
+     "spec": "2/4 BASE"
+    },
+    {
+     "ability": "Dragon Breath",
+     "hangar": "",
+     "hp": "115777",
+     "lvl": "4",
+     "name": "Ao Jun",
+     "spd": "38",
+     "spec": "0/5 RAIDER"
+    },
+    {
+     "ability": "Skyward",
+     "hangar": "",
+     "hp": "106300",
+     "lvl": "6?",
+     "name": "Seraph",
+     "spd": "43",
+     "spec": "0/5 ATTACK"
+    },
+    {
+     "ability": "Quake",
+     "hangar": "",
+     "hp": "87700",
+     "lvl": "6?",
+     "name": "Nether",
+     "spd": "50",
+     "spec": "2/5 SABOTEUR"
+    },
+    {
+     "ability": "Comet Splash",
+     "hangar": "",
+     "hp": "297700",
+     "lvl": "7",
+     "name": "Raptor",
+     "spd": "38",
+     "spec": "2/4 BASE"
+    },
+    {
+     "ability": "Clear Sky",
+     "hangar": "",
+     "hp": "166900",
+     "lvl": "9?",
+     "name": "Ophion",
+     "spd": "61",
+     "spec": "5/5 RAIDER"
+    },
+    {
+     "ability": "Mining",
+     "hangar": "",
+     "hp": "159500",
+     "lvl": "4",
+     "name": "Kaji",
+     "spd": "38",
+     "spec": "5/5 DAMAGE DEALER"
+    },
+    {
+     "ability": "Celestial Voice",
+     "hangar": "",
+     "hp": "181200",
+     "lvl": "5",
+     "name": "Sport Condor",
+     "spd": "46",
+     "spec": "0/4 BASE"
+    },
+    {
+     "ability": "Aggressive Blink",
+     "hangar": "",
+     "hp": "156000",
+     "lvl": "1",
+     "name": "Revenant",
+     "spd": "33",
+     "spec": "0/4 BASE"
+    },
+    {
+     "ability": "Overpower",
+     "hangar": "",
+     "hp": "66000",
+     "lvl": "1",
+     "name": "Retro Crisis",
+     "spd": "40",
+     "spec": "0/4 BASE"
+    },
+    {
+     "ability": "Sniper Mode",
+     "hangar": "",
+     "hp": "131500",
+     "lvl": "7",
+     "name": "Solid Jaeger",
+     "spd": "55",
+     "spec": "0/4 BASE"
+    },
+    {
+     "ability": "Overpower",
+     "hangar": "",
+     "hp": "72500",
+     "lvl": "4",
+     "name": "Crisis",
+     "spd": "44",
+     "spec": "1/5 DEFENSE"
+    },
+    {
+     "ability": "Bond",
+     "hangar": "",
+     "hp": "125900",
+     "lvl": "4",
+     "name": "Khepri",
+     "spd": "44",
+     "spec": "2/4 BASE"
+    },
+    {
+     "ability": "Flashing Escape",
+     "hangar": "",
+     "hp": "165600",
+     "lvl": "1",
+     "name": "Bagliore",
+     "spd": "25",
+     "spec": "0/4 BASE"
+    },
+    {
+     "ability": "Ferocity",
+     "hangar": "",
+     "hp": "64000",
+     "lvl": "1",
+     "name": "Lynx",
+     "spd": "50",
+     "spec": "0/4 BASE"
+    },
+    {
+     "ability": "Bastion Mode",
+     "hangar": "",
+     "hp": "221000",
+     "lvl": "10",
+     "name": "Raijin",
+     "spd": "37",
+     "spec": "0/4 BASE"
+    },
+    {
+     "ability": "Chain Blink",
+     "hangar": "",
+     "hp": "88000",
+     "lvl": "1",
+     "name": "Shenlou",
+     "spd": "50",
+     "spec": "0/4 BASE"
+    },
+    {
+     "ability": "Snowstorm",
+     "hangar": "",
+     "hp": "79700",
+     "lvl": "1",
+     "name": "Siren",
+     "spd": "38",
+     "spec": "0/4 BASE"
+    },
+    {
+     "ability": "Descend",
+     "hangar": "",
+     "hp": "101000",
+     "lvl": "4",
+     "name": "Inquisitor",
+     "spd": "37",
+     "spec": "4/5 ATTACK"
+    },
+    {
+     "ability": "Repair Mode",
+     "hangar": "",
+     "hp": "134600",
+     "lvl": "2",
+     "name": "Weyland",
+     "spd": "41",
+     "spec": "0/4 BASE"
+    },
+    {
+     "ability": "",
+     "hangar": "",
+     "hp": "158600",
+     "lvl": "9?",
+     "name": "Natasha",
+     "spd": "38",
+     "spec": "4/4 BASE"
+    },
+    {
+     "ability": "Battle Breach",
+     "hangar": "",
+     "hp": "80500",
+     "lvl": "1",
+     "name": "Imugi",
+     "spd": "40",
+     "spec": "1/4 BASE"
+    },
+    {
+     "ability": "Metamorphosis",
+     "hangar": "",
+     "hp": "115000",
+     "lvl": "6?",
+     "name": "Skyros",
+     "spd": "57",
+     "spec": "0/5 SABOTEUR"
+    },
+    {
+     "ability": "Aggressive Blink",
+     "hangar": "",
+     "hp": "235200",
+     "lvl": "6?",
+     "name": "Retro Revenant",
+     "spd": "41",
+     "spec": "5/5 BRAWLER"
+    },
+    {
+     "ability": "Firestorm",
+     "hangar": "",
+     "hp": "120000",
+     "lvl": "5",
+     "name": "Kitsune Harpy",
+     "spd": "44",
+     "spec": "0/5 DAMAGE DEALER"
+    },
+    {
+     "ability": "Shapeshift",
+     "hangar": "",
+     "hp": "100400",
+     "lvl": "5",
+     "name": "Fafnir",
+     "spd": "35",
+     "spec": "0/5 RAIDER"
+    },
+    {
+     "ability": "Remote Assault",
+     "hangar": "",
+     "hp": "81600",
+     "lvl": "5",
+     "name": "Mars",
+     "spd": "49",
+     "spec": "0/5 ATTACK"
+    },
+    {
+     "ability": "Blink Support",
+     "hangar": "",
+     "hp": "113400",
+     "lvl": "3",
+     "name": "Curie",
+     "spd": "44",
+     "spec": "0/4 BASE"
+    },
+    {
+     "ability": "Bond",
+     "hangar": "",
+     "hp": "115100",
+     "lvl": "1",
+     "name": "Eldritch Khepri",
+     "spd": "40",
+     "spec": "0/4 BASE"
+    }
+   ],
+   "src": "screenshots 30 Nov 2026, stripped inventory",
+   "ts": 1796084456888
+  }
+ },
+ "matches": {
+  "m_20261005_1759": {
+   "dmg": 3450834,
+   "lost": "",
+   "mode": "Domination",
+   "note": "Squad with graggs01. #1 on team. 6 kills, 1 assist, 1 beacon, 1599 honor. +575,640 silver, 4 keys. Alive at the end, so it should count for the squad survive task.",
+   "res": "Loss",
+   "ts": 1791237572000
+  },
+  "m_20261005_1803": {
+   "dmg": 641193,
+   "lost": "",
+   "mode": "Domination",
+   "note": "Squad. Won by beacon control. 2nd on team. 2 kills, 1 assist, 0 beacons, 974 honor. +350,640 silver, 3 gold, 4 keys. Alive at the end, so it counts for the squad survive task.",
+   "res": "Win",
+   "ts": 1791237792000
+  },
+  "m_20261019_2046": {
+   "dmg": 4426137,
+   "lost": "",
+   "mode": "Team Deathmatch",
+   "note": "Arcane Castle, Hangar 2, squad with LIL.DUDE. Won 34-16, 2nd on team, 13 kills, 3 assists. Team tab shows 4,426,137 damage; rewards tab shows 2,963,005 dealt. Killed once by DusTeR71's Scorpion.",
+   "res": "Win",
+   "ts": 1792457160000
+  }
+ },
+ "ovw": {
+  "Void": {
+   "lvl": 11,
+   "qty": 2
+  }
+ },
+ "pilots": {
+  "alika_renner": {
+   "lvl": 1,
+   "nm": "Alika Renner (Ao Jun), on Ao Jun"
+  },
+  "danny_kiberia": {
+   "lvl": 21,
+   "nm": "Danny Kiberia (Rex)"
+  },
+  "gina_bertini": {
+   "lvl": 1,
+   "nm": "Gina Bertini (Raptor)"
+  },
+  "gloria_earhart_spares": {
+   "lvl": 1,
+   "nm": "Gloria Earhart (Raptor) x3 spare"
+  },
+  "james_velocci": {
+   "lvl": 1,
+   "nm": "James Velocci (Condor)"
+  },
+  "jill_summers": {
+   "lvl": 1,
+   "nm": "Jill Summers (Seraph) x2"
+  },
+  "john_orsted": {
+   "lvl": 1,
+   "nm": "John Orsted (Pathfinder)"
+  },
+  "kai_ruo": {
+   "lvl": 1,
+   "nm": "Kai Ruo (Vector)"
+  },
+  "kyle_rogers": {
+   "lvl": 1,
+   "nm": "Kyle Rogers (Inquisitor), on Inquisitor"
+  },
+  "livia_borgia": {
+   "lvl": 1,
+   "nm": "Livia Borgia (Condor) x3"
+  },
+  "lucius_palma": {
+   "lvl": 22,
+   "nm": "Lucius Palma (Hastatus)"
+  },
+  "nessa_riggs": {
+   "lvl": 1,
+   "nm": "Nessa Riggs (Raven), on Raven"
+  },
+  "nova_light": {
+   "lvl": 1,
+   "nm": "Nova Light (Bagliore)"
+  },
+  "rolf_garcia": {
+   "lvl": 1,
+   "nm": "Rolf Garcia (Nether)"
+  },
+  "ryder_mourn": {
+   "lvl": 1,
+   "nm": "Ryder Mourn (Stryx)"
+  },
+  "sophie_kovac": {
+   "lvl": 1,
+   "nm": "Sophie Kovač (Natasha), on Natasha"
+  },
+  "spare_copies": {
+   "lvl": 1,
+   "nm": "Spare copies: 3V3R3TT x2 (lvl 1, one on Samjok, one on Kaji lvl 2), Hugo Booker, Mei Lan, Single Malt, Willa Owe (on Retro Revenant), James Velocci (on Hastatus), John Orsted (on Khepri)"
+  },
+  "svyatogor": {
+   "lvl": 1,
+   "nm": "Svyatogor Belo… (Fafnir), on Fafnir"
+  }
+ },
+ "projects": {
+  "p-aoming": {
+   "ag": 0,
+   "au": 0,
+   "cmp": 0,
+   "done": false,
+   "name": "Arm Titan Ao Ming (Striker, Void 8, 2x Torch 10)",
+   "ts": 1790976100000,
+   "why": "313k Titan sitting empty, costs nothing"
+  },
+  "p-drones": {
+   "ag": 0,
+   "au": 0,
+   "cmp": 0,
+   "done": false,
+   "name": "Fill the 24 empty drone slots",
+   "ts": 1790976200000,
+   "why": "18 drones owned, only 6 deployed"
+  },
+  "p-pilots": {
+   "ag": 0,
+   "au": 0,
+   "cmp": 0,
+   "done": false,
+   "name": "Seat pilots in the 10 AI controlled slots",
+   "ts": 1790976300000,
+   "why": "AI is worse than any pilot"
+  },
+  "p-samjok-mk3": {
+   "ag": 0,
+   "au": 0,
+   "cmp": 0,
+   "done": false,
+   "name": "Samjok MK2 to MK3",
+   "ts": 1790976000000,
+   "why": "Extermination 3 and 5"
   }
  },
  "upgrades": {
-  "regulator_lvl5_20261005": {
-   "ag": 0,
-   "bot": "Regulator",
-   "done": false,
-   "hrs": 12,
-   "step": "Level 3 to 4 done; level 4 to 5 running, ready about 6:21 AM Oct 6 (cost 1.7M silver after -15%)",
-   "ts": 1791238909000
-  },
   "anaksor_lvl10_20261005": {
    "ag": 43000000,
    "bot": "Anaksor",
@@ -558,6 +3068,22 @@
    "hrs": 74,
    "step": "Level 10 (started 5:38 PM Oct 5, ready ~7:38 PM Oct 8)",
    "ts": 1791236280000
+  },
+  "ardent_imugi_l7_1030": {
+   "ag": 6000000,
+   "bot": "Ardent Imugi",
+   "done": false,
+   "hrs": 102,
+   "step": "Level 7 (120,700 HP, Battle Breach 10%)",
+   "ts": 1793403600000
+  },
+  "cruel_claw_l3_1030": {
+   "ag": 0,
+   "bot": "Cruel Claw",
+   "done": false,
+   "hrs": 5,
+   "step": "Level 3 (1,760 damage, +177)",
+   "ts": 1793403600000
   },
   "nanea_5_6_20261005": {
    "ag": 6000000,
@@ -583,6 +3109,14 @@
    "step": "Levels 1 to 7 on 19 Oct (303 to 489 dmg). Level 7 step takes 1d 10h with x2",
    "ts": 1792458900000
   },
+  "regulator_lvl5_20261005": {
+   "ag": 0,
+   "bot": "Regulator",
+   "done": false,
+   "hrs": 12,
+   "step": "Level 3 to 4 done; level 4 to 5 running, ready about 6:21 AM Oct 6 (cost 1.7M silver after -15%)",
+   "ts": 1791238909000
+  },
   "retro_reaper_l4_20261019": {
    "ag": 0,
    "bot": "Retro Reaper",
@@ -601,6 +3135,20 @@
   }
  },
  "weekly": {
+  "best_investment_beacons": {
+   "done": false,
+   "ends": "2026-10-22",
+   "name": "Best Investment daily: capture beacons 0/3, participate 1/2 (damage and win done). Pass level 19",
+   "reward": "OXP",
+   "ts": 1792458001000
+  },
+  "clan_thorium_20261019": {
+   "done": false,
+   "ends": "",
+   "name": "Clan: Thorium for the Clan. Gain Honor 2809/3200 (win and 5 kills done)",
+   "reward": "Thorium",
+   "ts": 1792458000000
+  },
   "daily_beacons": {
    "done": false,
    "ends": "2026-10-06",
@@ -621,36 +3169,7 @@
    "name": "Simulation Errors: Win 5 battles — 5/5 (claim it)",
    "reward": "15",
    "ts": 1791237300001
-  },
-  "clan_thorium_20261019": {
-   "done": false,
-   "ends": "",
-   "name": "Clan: Thorium for the Clan. Gain Honor 2809/3200 (win and 5 kills done)",
-   "reward": "Thorium",
-   "ts": 1792458000000
-  },
-  "best_investment_beacons": {
-   "done": false,
-   "ends": "2026-10-22",
-   "name": "Best Investment daily: capture beacons 0/3, participate 1/2 (damage and win done). Pass level 19",
-   "reward": "OXP",
-   "ts": 1792458001000
   }
  },
- "events": {
-  "mothership_fleet": {
-   "mod": "Active: Keel (Sequence) with Gravity Amplifier, Lock Down Blast Cannon (40,000 dmg, 50m radius, 1100m), Anti Jamming Support",
-   "name": "Mothership fleet (19 Oct)",
-   "note": "Spare turrets: Laser Blast Cannon (17,000), Enhanced Aegis System x3, Repair Blast Station x4. Orion is the pick when the enemy brings titans.",
-   "score": "",
-   "squad": "Also owned: Dreadnought (Orbital Strike), Orion (Energy Hole, +60% vs titans), Northlight, Thor, Paladin (Aegis 150,000), Roulette, Beholder (86,400, Doom Gaze), Frederick, Bifrost",
-   "ts": 1792460000000
-  }
- },
- "ovw": {
-  "Void": {
-   "lvl": 11,
-   "qty": 2
-  }
- }
+ "_v": 20261130
 }
