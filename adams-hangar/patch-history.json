@@ -1,5 +1,6 @@
 {
  "versions": [
+  "12.6",
   "12.5",
   "12.4",
   "12.3",
@@ -48,9 +49,6 @@
     "ver": "12.5",
     "verdict": "mixed"
    },
-   "now": {
-    "hp": 0.8333333333333334
-   },
    "note": "Buffed and nerfed in 12.5"
   },
   "robot/samjok-mk2": {
@@ -58,14 +56,14 @@
    "name": "Samjok MK2",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "robot/dux-mk2": {
    "kind": "robot",
    "name": "Dux MK2",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "robot/teth-mk2": {
    "kind": "robot",
@@ -172,10 +170,6 @@
     "ver": "12.5",
     "verdict": "mixed"
    },
-   "now": {
-    "hp": 0.7878787878787878,
-    "speed": 58
-   },
    "note": "Buffed and nerfed in 12.5; changed in 2 updates since 12.0"
   },
   "robot/hastatus-mk2": {
@@ -217,14 +211,14 @@
    "name": "ULTIMATE Spectre MK2",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "robot/ravager-mk2": {
    "kind": "robot",
    "name": "Ravager MK2",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "robot/scorpion-mk2": {
    "kind": "robot",
@@ -249,9 +243,6 @@
    "latest": {
     "ver": "12.5",
     "verdict": "buff"
-   },
-   "now": {
-    "hp": 1.0945273631840795
    },
    "note": "Buffed in 12.5"
   },
@@ -335,9 +326,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "speed": 65
-   },
    "note": "Buffed in 12.5"
   },
   "robot/vulcan-mk2": {
@@ -345,14 +333,14 @@
    "name": "Vulcan MK2",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "robot/fenrir-mk2": {
    "kind": "robot",
    "name": "Fenrir MK2",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "robot/noir-shenlou-mk2": {
    "kind": "robot",
@@ -385,21 +373,21 @@
    "name": "Nuo",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "robot/fang": {
    "kind": "robot",
    "name": "Fang",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "robot/shell": {
    "kind": "robot",
    "name": "Shell",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "robot/ammit": {
    "kind": "robot",
@@ -468,10 +456,6 @@
     "ver": "12.5",
     "verdict": "mixed"
    },
-   "now": {
-    "hp": 1.1111111111111112,
-    "speed": 35
-   },
    "note": "Buffed and nerfed in 12.5; changed in 2 updates since 12.0"
   },
   "robot/ophion": {
@@ -479,7 +463,7 @@
    "name": "Ophion",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "robot/seraph": {
    "kind": "robot",
@@ -516,14 +500,14 @@
    "name": "Demeter",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "robot/retro-revenant": {
    "kind": "robot",
    "name": "Retro Revenant",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "robot/blaze-rex": {
    "kind": "robot",
@@ -588,14 +572,14 @@
    "name": "Kitsune Harpy",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "robot/raptor": {
    "kind": "robot",
    "name": "Raptor",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "robot/ao-jun": {
    "kind": "robot",
@@ -666,49 +650,49 @@
    "name": "Kaji",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "robot/stryx": {
    "kind": "robot",
    "name": "Stryx",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "robot/crisis": {
    "kind": "robot",
    "name": "Crisis",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "robot/mars": {
    "kind": "robot",
    "name": "Mars",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "robot/harpy": {
    "kind": "robot",
    "name": "Harpy",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "robot/natasha": {
    "kind": "robot",
    "name": "Natasha",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "robot/fafnir": {
    "kind": "robot",
    "name": "Fafnir",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "robot/ardent-imugi": {
    "kind": "robot",
@@ -737,9 +721,6 @@
    "latest": {
     "ver": "12.5",
     "verdict": "buff"
-   },
-   "now": {
-    "speed": 52
    },
    "note": "Buffed in 12.5"
   },
@@ -827,9 +808,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "hp": 1.0624169986719787
-   },
    "note": "Buffed in 12.5"
   },
   "titan/newton": {
@@ -855,9 +833,6 @@
    "latest": {
     "ver": "12.5",
     "verdict": "buff"
-   },
-   "now": {
-    "speed": 47
    },
    "note": "Buffed in 12.5"
   },
@@ -896,21 +871,21 @@
    "name": "Sirocco",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "titan/kid": {
    "kind": "titan",
    "name": "Kid",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "titan/nodens": {
    "kind": "titan",
    "name": "Nodens",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "titan/princeps": {
    "kind": "titan",
@@ -963,9 +938,6 @@
     "ver": "12.5",
     "verdict": "mixed"
    },
-   "now": {
-    "hp": 1.05
-   },
    "note": "Buffed and nerfed in 12.5; changed in 2 updates since 12.0"
   },
   "titan/indra": {
@@ -973,28 +945,28 @@
    "name": "Indra",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "titan/bersagliere": {
    "kind": "titan",
    "name": "Bersagliere",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "titan/mauler": {
    "kind": "titan",
    "name": "Mauler",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "titan/minos": {
    "kind": "titan",
    "name": "Minos",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "titan/ao-ming": {
    "kind": "titan",
@@ -1027,7 +999,7 @@
    "name": "Kirin MK2",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/liodari": {
    "kind": "weapon",
@@ -1080,10 +1052,6 @@
     "ver": "12.5",
     "verdict": "nerf"
    },
-   "now": {
-    "reload": 6,
-    "dmg": 0.95
-   },
    "note": "Nerfed in 12.5; changed in 2 updates since 12.0"
   },
   "weapon/kirin": {
@@ -1091,7 +1059,7 @@
    "name": "Kirin",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/boom": {
    "kind": "weapon",
@@ -1120,10 +1088,6 @@
    "latest": {
     "ver": "12.5",
     "verdict": "mixed"
-   },
-   "now": {
-    "reload": 10,
-    "dmg": 1.05
    },
    "note": "Buffed and nerfed in 12.5"
   },
@@ -1155,10 +1119,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "dmg": 1.05,
-    "reload": 4
-   },
    "note": "Buffed in 12.5"
   },
   "weapon/baihu-stake": {
@@ -1184,9 +1144,6 @@
    "latest": {
     "ver": "12.5",
     "verdict": "buff"
-   },
-   "now": {
-    "dmg": 1.2142857142857142
    },
    "note": "Buffed in 12.5"
   },
@@ -1230,9 +1187,6 @@
     "ver": "12.5",
     "verdict": "mixed"
    },
-   "now": {
-    "dmg": 1.1249777777777779
-   },
    "note": "Buffed and nerfed in 12.5"
   },
   "weapon/shantak": {
@@ -1275,9 +1229,6 @@
     "ver": "12.5",
     "verdict": "mixed"
    },
-   "now": {
-    "dmg": 1.1249777777777779
-   },
    "note": "Buffed and nerfed in 12.5"
   },
   "weapon/fatal-havoc": {
@@ -1285,7 +1236,7 @@
    "name": "Fatal Havoc",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/pilum": {
    "kind": "weapon",
@@ -1353,10 +1304,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "dmg": 1.0583333333333333,
-    "reload": 4
-   },
    "note": "Buffed in 12.5"
   },
   "weapon/talon": {
@@ -1387,10 +1334,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "dmg": 1.0583333333333333,
-    "reload": 4
-   },
    "note": "Buffed in 12.5"
   },
   "weapon/screamer": {
@@ -1398,70 +1341,70 @@
    "name": "Screamer",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/prisma": {
    "kind": "weapon",
    "name": "Prisma",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/steel-pshent": {
    "kind": "weapon",
    "name": "Steel Pshent",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/hammer": {
    "kind": "weapon",
    "name": "Hammer",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/pshent": {
    "kind": "weapon",
    "name": "Pshent",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/reaper": {
    "kind": "weapon",
    "name": "Reaper",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/dune": {
    "kind": "weapon",
    "name": "Dune",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/retro-reaper": {
    "kind": "weapon",
    "name": "Retro Reaper",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/jotunn": {
    "kind": "weapon",
    "name": "Jotunn",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/steel-piercer": {
    "kind": "weapon",
    "name": "Steel Piercer",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/nucleon": {
    "kind": "weapon",
@@ -1490,9 +1433,6 @@
    "latest": {
     "ver": "12.5",
     "verdict": "buff"
-   },
-   "now": {
-    "dmg": 1.1833333333333333
    },
    "note": "Buffed in 12.5"
   },
@@ -1545,9 +1485,6 @@
    "latest": {
     "ver": "12.5",
     "verdict": "buff"
-   },
-   "now": {
-    "dmg": 1.0174029451137885
    },
    "note": "Buffed in 12.5"
   },
@@ -1610,9 +1547,6 @@
     "ver": "12.5",
     "verdict": "mixed"
    },
-   "now": {
-    "dmg": 1.120754716981132
-   },
    "note": "Buffed and nerfed in 12.5; changed in 2 updates since 12.0"
   },
   "weapon/blaze-kelvin": {
@@ -1674,9 +1608,6 @@
     "ver": "12.5",
     "verdict": "mixed"
    },
-   "now": {
-    "dmg": 1.120754716981132
-   },
    "note": "Buffed and nerfed in 12.5; changed in 2 updates since 12.0"
   },
   "weapon/noir-fengbao": {
@@ -1706,10 +1637,6 @@
    "latest": {
     "ver": "12.5",
     "verdict": "buff"
-   },
-   "now": {
-    "dmg": 1.0992063492063493,
-    "reload": 9
    },
    "note": "Buffed in 12.5"
   },
@@ -1741,10 +1668,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "dmg": 1.0992063492063493,
-    "reload": 9
-   },
    "note": "Buffed in 12.5"
   },
   "weapon/damper": {
@@ -1771,9 +1694,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "dmg": 1.12
-   },
    "note": "Buffed in 12.5"
   },
   "weapon/athos": {
@@ -1781,14 +1701,14 @@
    "name": "Athos",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/leinani": {
    "kind": "weapon",
    "name": "Leinani",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/lumen-h": {
    "kind": "weapon",
@@ -1818,9 +1738,6 @@
     "ver": "12.5",
     "verdict": "mixed"
    },
-   "now": {
-    "dmg": 1.5384615384615385
-   },
    "note": "Buffed and nerfed in 12.5"
   },
   "weapon/spirit-smuta": {
@@ -1847,9 +1764,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "dmg": 1.0597243491577335
-   },
    "note": "Buffed in 12.5"
   },
   "weapon/hwangje": {
@@ -1875,9 +1789,6 @@
    "latest": {
     "ver": "12.5",
     "verdict": "buff"
-   },
-   "now": {
-    "dmg": 1.2609786700125472
    },
    "note": "Buffed in 12.5"
   },
@@ -1930,9 +1841,6 @@
    "latest": {
     "ver": "12.5",
     "verdict": "buff"
-   },
-   "now": {
-    "dmg": 1.087248322147651
    },
    "note": "Buffed in 12.5"
   },
@@ -1987,10 +1895,6 @@
     "ver": "12.5",
     "verdict": "nerf"
    },
-   "now": {
-    "reload": 7,
-    "dmg": 0.9
-   },
    "note": "Nerfed in 12.5; changed in 2 updates since 12.0"
   },
   "weapon/royal-kroko": {
@@ -2043,10 +1947,6 @@
    "latest": {
     "ver": "12.5",
     "verdict": "mixed"
-   },
-   "now": {
-    "reload": 6,
-    "dmg": 1.0706830601092896
    },
    "note": "Buffed and nerfed in 12.5; changed in 2 updates since 12.0"
   },
@@ -2101,10 +2001,6 @@
     "ver": "12.5",
     "verdict": "mixed"
    },
-   "now": {
-    "reload": 6,
-    "dmg": 1.0706830601092896
-   },
    "note": "Buffed and nerfed in 12.5; changed in 2 updates since 12.0"
   },
   "weapon/murix": {
@@ -2150,14 +2046,14 @@
    "name": "Discipline MK2",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/mogwan": {
    "kind": "weapon",
    "name": "Mogwan",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/unknown-shatter": {
    "kind": "weapon",
@@ -2186,10 +2082,6 @@
    "latest": {
     "ver": "12.5",
     "verdict": "buff"
-   },
-   "now": {
-    "dmg": 1.1788617886178863,
-    "reload": 4
    },
    "note": "Buffed in 12.5"
   },
@@ -2221,10 +2113,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "dmg": 1.1788617886178863,
-    "reload": 4
-   },
    "note": "Buffed in 12.5"
   },
   "weapon/havoc": {
@@ -2232,7 +2120,7 @@
    "name": "Havoc",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/spike": {
    "kind": "weapon",
@@ -2258,9 +2146,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "dmg": 1.19
-   },
    "note": "Buffed in 12.5"
   },
   "weapon/discipline": {
@@ -2268,7 +2153,7 @@
    "name": "Discipline",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/void-urhag": {
    "kind": "weapon",
@@ -2309,9 +2194,6 @@
    "latest": {
     "ver": "12.5",
     "verdict": "mixed"
-   },
-   "now": {
-    "dmg": 1.125
    },
    "note": "Buffed and nerfed in 12.5"
   },
@@ -2355,9 +2237,6 @@
     "ver": "12.5",
     "verdict": "mixed"
    },
-   "now": {
-    "dmg": 1.125
-   },
    "note": "Buffed and nerfed in 12.5"
   },
   "weapon/harmattan-m": {
@@ -2365,7 +2244,7 @@
    "name": "Harmattan-M",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/jaw": {
    "kind": "weapon",
@@ -2395,10 +2274,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "dmg": 1.0592592592592593,
-    "reload": 4
-   },
    "note": "Buffed in 12.5"
   },
   "weapon/growler": {
@@ -2406,28 +2281,28 @@
    "name": "Growler",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/steel-deshret": {
    "kind": "weapon",
    "name": "Steel Deshret",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/mace": {
    "kind": "weapon",
    "name": "Mace",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/freedom-mace": {
    "kind": "weapon",
    "name": "Freedom Mace",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/cryptic-hazard": {
    "kind": "weapon",
@@ -2453,9 +2328,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "dmg": 1.1013333333333333
-   },
    "note": "Buffed in 12.5"
   },
   "weapon/ultimate-orkan": {
@@ -2463,7 +2335,7 @@
    "name": "ULTIMATE Orkan",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/hazard": {
    "kind": "weapon",
@@ -2489,9 +2361,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "dmg": 1.1013333333333333
-   },
    "note": "Buffed in 12.5"
   },
   "weapon/chione": {
@@ -2499,14 +2368,14 @@
    "name": "Chione",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/hurricane": {
    "kind": "weapon",
    "name": "Hurricane",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/blaze-fahrenheit": {
    "kind": "weapon",
@@ -2604,9 +2473,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "dmg": 1.2502131287297529
-   },
    "note": "Buffed in 12.5; changed in 2 updates since 12.0"
   },
   "weapon/regulator": {
@@ -2614,7 +2480,7 @@
    "name": "Regulator",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/labrys": {
    "kind": "weapon",
@@ -2655,9 +2521,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "dmg": 1.2502131287297529
-   },
    "note": "Buffed in 12.5; changed in 2 updates since 12.0"
   },
   "weapon/leiming": {
@@ -2688,10 +2551,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "dmg": 1.0503778337531486,
-    "reload": 9
-   },
    "note": "Buffed in 12.5"
   },
   "weapon/porthos": {
@@ -2699,14 +2558,14 @@
    "name": "Porthos",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/nanea": {
    "kind": "weapon",
    "name": "Nanea",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/ardent-yeoje": {
    "kind": "weapon",
@@ -2731,9 +2590,6 @@
    "latest": {
     "ver": "12.5",
     "verdict": "buff"
-   },
-   "now": {
-    "dmg": 1.1442672741078208
    },
    "note": "Buffed in 12.5"
   },
@@ -2788,10 +2644,6 @@
     "ver": "12.5",
     "verdict": "nerf"
    },
-   "now": {
-    "reload": 7,
-    "dmg": 0.9
-   },
    "note": "Nerfed in 12.5; changed in 2 updates since 12.0"
   },
   "weapon/yeoje": {
@@ -2817,9 +2669,6 @@
    "latest": {
     "ver": "12.5",
     "verdict": "buff"
-   },
-   "now": {
-    "dmg": 1.1442672741078208
    },
    "note": "Buffed in 12.5"
   },
@@ -2847,9 +2696,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "dmg": 1.1849315068493151
-   },
    "note": "Buffed in 12.5"
   },
   "weapon/razdor": {
@@ -2875,9 +2721,6 @@
    "latest": {
     "ver": "12.5",
     "verdict": "buff"
-   },
-   "now": {
-    "dmg": 1.1849315068493151
    },
    "note": "Buffed in 12.5"
   },
@@ -2905,9 +2748,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "dmg": 1.0515695067264574
-   },
    "note": "Buffed in 12.5"
   },
   "weapon/deceiver": {
@@ -2915,21 +2755,21 @@
    "name": "Deceiver",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/skadi": {
    "kind": "weapon",
    "name": "Skadi",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/g-a-s": {
    "kind": "weapon",
    "name": "G.A.S.",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/royal-hippo": {
    "kind": "weapon",
@@ -2981,10 +2821,6 @@
    "latest": {
     "ver": "12.5",
     "verdict": "nerf"
-   },
-   "now": {
-    "reload": 6,
-    "dmg": 0.95
    },
    "note": "Nerfed in 12.5; changed in 2 updates since 12.0"
   },
@@ -3039,10 +2875,6 @@
     "ver": "12.5",
     "verdict": "nerf"
    },
-   "now": {
-    "reload": 6,
-    "dmg": 0.95
-   },
    "note": "Nerfed in 12.5; changed in 2 updates since 12.0"
   },
   "weapon/gangil-mk2": {
@@ -3050,7 +2882,7 @@
    "name": "Gangil MK2",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/blaze-elox": {
    "kind": "weapon",
@@ -3095,7 +2927,7 @@
    "name": "Smite MK2",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/pow": {
    "kind": "weapon",
@@ -3125,10 +2957,6 @@
     "ver": "12.5",
     "verdict": "mixed"
    },
-   "now": {
-    "reload": 10,
-    "dmg": 1.05
-   },
    "note": "Buffed and nerfed in 12.5"
   },
   "weapon/needle": {
@@ -3136,7 +2964,7 @@
    "name": "Needle",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/elox": {
    "kind": "weapon",
@@ -3204,10 +3032,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "dmg": 1.0853932584269663,
-    "reload": 4
-   },
    "note": "Buffed in 12.5"
   },
   "weapon/unknown-splinter": {
@@ -3238,10 +3062,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "dmg": 1.0853932584269663,
-    "reload": 4
-   },
    "note": "Buffed in 12.5"
   },
   "weapon/scatter": {
@@ -3249,14 +3069,14 @@
    "name": "Scatter",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/smite": {
    "kind": "weapon",
    "name": "Smite",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/voonith": {
    "kind": "weapon",
@@ -3297,9 +3117,6 @@
    "latest": {
     "ver": "12.5",
     "verdict": "mixed"
-   },
-   "now": {
-    "dmg": 1.1250666666666667
    },
    "note": "Buffed and nerfed in 12.5"
   },
@@ -3369,10 +3186,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "dmg": 1.0594594594594595,
-    "reload": 4
-   },
    "note": "Buffed in 12.5"
   },
   "weapon/steel-hedjet": {
@@ -3380,35 +3193,35 @@
    "name": "Steel Hedjet",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/harmattan-l": {
    "kind": "weapon",
    "name": "Harmattan-L",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/howler": {
    "kind": "weapon",
    "name": "Howler",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/sport-howler": {
    "kind": "weapon",
    "name": "Sport Howler",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/hedjet": {
    "kind": "weapon",
    "name": "Hedjet",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/claw": {
    "kind": "weapon",
@@ -3438,10 +3251,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "dmg": 1.0594594594594595,
-    "reload": 4
-   },
    "note": "Buffed in 12.5"
   },
   "weapon/ardent-spear": {
@@ -3449,42 +3258,42 @@
    "name": "Ardent Spear",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/cudgel": {
    "kind": "weapon",
    "name": "Cudgel",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/freedom-cudgel": {
    "kind": "weapon",
    "name": "Freedom Cudgel",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/spear": {
    "kind": "weapon",
    "name": "Spear",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/blight": {
    "kind": "weapon",
    "name": "Blight",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/morana": {
    "kind": "weapon",
    "name": "Morana",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/ksiphos": {
    "kind": "weapon",
@@ -3525,9 +3334,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "dmg": 1.0671397379912664
-   },
    "note": "Buffed in 12.5; changed in 2 updates since 12.0"
   },
   "weapon/frozen-tamer": {
@@ -3554,9 +3360,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "dmg": 1.1176470588235294
-   },
    "note": "Buffed in 12.5"
   },
   "weapon/tamer": {
@@ -3582,9 +3385,6 @@
    "latest": {
     "ver": "12.5",
     "verdict": "buff"
-   },
-   "now": {
-    "dmg": 1.1176470588235294
    },
    "note": "Buffed in 12.5"
   },
@@ -3647,9 +3447,6 @@
     "ver": "12.5",
     "verdict": "mixed"
    },
-   "now": {
-    "dmg": 1.1
-   },
    "note": "Buffed and nerfed in 12.5; changed in 2 updates since 12.0"
   },
   "weapon/aramis": {
@@ -3657,14 +3454,14 @@
    "name": "Aramis",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/ardent-taeja": {
    "kind": "weapon",
    "name": "Ardent Taeja",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/shifang": {
    "kind": "weapon",
@@ -3694,10 +3491,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "dmg": 1.1031746031746033,
-    "reload": 9
-   },
    "note": "Buffed in 12.5"
   },
   "weapon/taeja": {
@@ -3705,7 +3498,7 @@
    "name": "Taeja",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/omen-lumen-l": {
    "kind": "weapon",
@@ -3734,9 +3527,6 @@
    "latest": {
     "ver": "12.5",
     "verdict": "mixed"
-   },
-   "now": {
-    "dmg": 1.5384615384615385
    },
    "note": "Buffed and nerfed in 12.5"
   },
@@ -3768,9 +3558,6 @@
     "ver": "12.5",
     "verdict": "mixed"
    },
-   "now": {
-    "dmg": 1.5384615384615385
-   },
    "note": "Buffed and nerfed in 12.5"
   },
   "weapon/kramola": {
@@ -3778,7 +3565,7 @@
    "name": "Kramola",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/toxin": {
    "kind": "weapon",
@@ -3819,9 +3606,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "dmg": 1.0538720538720538
-   },
    "note": "Buffed in 12.5; changed in 2 updates since 12.0"
   },
   "weapon/trickster": {
@@ -3829,14 +3613,14 @@
    "name": "Trickster",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/noricum-mk2": {
    "kind": "weapon",
    "name": "Noricum MK2",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/velos": {
    "kind": "weapon",
@@ -3888,10 +3672,6 @@
    "latest": {
     "ver": "12.5",
     "verdict": "nerf"
-   },
-   "now": {
-    "reload": 7,
-    "dmg": 0.9
    },
    "note": "Nerfed in 12.5; changed in 2 updates since 12.0"
   },
@@ -3980,9 +3760,6 @@
     "ver": "12.5",
     "verdict": "mixed"
    },
-   "now": {
-    "dmg": 1.5384615384615385
-   },
    "note": "Buffed and nerfed in 12.5"
   },
   "weapon/lumen-m": {
@@ -4013,9 +3790,6 @@
     "ver": "12.5",
     "verdict": "mixed"
    },
-   "now": {
-    "dmg": 1.5384615384615385
-   },
    "note": "Buffed and nerfed in 12.5"
   },
   "weapon/ballista": {
@@ -4023,7 +3797,7 @@
    "name": "Ballista",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/arbiter": {
    "kind": "weapon",
@@ -4049,9 +3823,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "dmg": 1.125
-   },
    "note": "Buffed in 12.5"
   },
   "weapon/equalizer": {
@@ -4059,7 +3830,7 @@
    "name": "Equalizer",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/tonans": {
    "kind": "weapon",
@@ -4084,9 +3855,6 @@
    "latest": {
     "ver": "12.5",
     "verdict": "buff"
-   },
-   "now": {
-    "dmg": 1.2131498470948012
    },
    "note": "Buffed in 12.5"
   },
@@ -4140,9 +3908,6 @@
    "latest": {
     "ver": "12.5",
     "verdict": "mixed"
-   },
-   "now": {
-    "dmg": 0.5948051948051948
    },
    "note": "Buffed and nerfed in 12.5; changed in 2 updates since 12.0"
   },
@@ -4201,9 +3966,6 @@
     "ver": "12.5",
     "verdict": "mixed"
    },
-   "now": {
-    "dmg": 0.7653846153846153
-   },
    "note": "Buffed and nerfed in 12.5; changed in 2 updates since 12.0"
   },
   "weapon/striker": {
@@ -4211,7 +3973,7 @@
    "name": "Striker",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/discordia": {
    "kind": "weapon",
@@ -4237,9 +3999,6 @@
     "ver": "12.5",
     "verdict": "buff"
    },
-   "now": {
-    "dmg": 1.1480938416422288
-   },
    "note": "Buffed in 12.5"
   },
   "weapon/basilisk": {
@@ -4247,7 +4006,7 @@
    "name": "Basilisk",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/furnace": {
    "kind": "weapon",
@@ -4276,10 +4035,6 @@
    "latest": {
     "ver": "12.5",
     "verdict": "mixed"
-   },
-   "now": {
-    "dmg": 0.6805194805194805,
-    "reload": 8
    },
    "note": "Buffed and nerfed in 12.5"
   },
@@ -4338,9 +4093,6 @@
     "ver": "12.5",
     "verdict": "mixed"
    },
-   "now": {
-    "dmg": 0.7653846153846153
-   },
    "note": "Buffed and nerfed in 12.5; changed in 2 updates since 12.0"
   },
   "weapon/oxy": {
@@ -4382,9 +4134,6 @@
     "ver": "12.5",
     "verdict": "nerf"
    },
-   "now": {
-    "dmg": 0.875264910687254
-   },
    "note": "Nerfed in 12.5; changed in 2 updates since 12.0"
   },
   "weapon/cinder": {
@@ -4392,21 +4141,21 @@
    "name": "Cinder",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/barq-b": {
    "kind": "weapon",
    "name": "Barq-B",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/tumultus": {
    "kind": "weapon",
    "name": "Tumultus",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "weapon/torch": {
    "kind": "weapon",
@@ -4435,10 +4184,6 @@
    "latest": {
     "ver": "12.5",
     "verdict": "mixed"
-   },
-   "now": {
-    "dmg": 0.564935064935065,
-    "reload": 8
    },
    "note": "Buffed and nerfed in 12.5"
   },
@@ -4477,91 +4222,91 @@
    "name": "Armadillo",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "drone/barrel": {
    "kind": "drone",
    "name": "Barrel",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "drone/beak": {
    "kind": "drone",
    "name": "Beak",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "drone/daltokki": {
    "kind": "drone",
    "name": "Daltokki",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "drone/freezo": {
    "kind": "drone",
    "name": "Freezo",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "drone/glider": {
    "kind": "drone",
    "name": "Glider",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "drone/hiruko": {
    "kind": "drone",
    "name": "Hiruko",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "drone/kestrel": {
    "kind": "drone",
    "name": "Kestrel",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "drone/moderator": {
    "kind": "drone",
    "name": "Moderator",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "drone/nebula": {
    "kind": "drone",
    "name": "Nebula",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "drone/paralysis": {
    "kind": "drone",
    "name": "Paralysis",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "drone/qingting": {
    "kind": "drone",
    "name": "Qingting",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "drone/reviver": {
    "kind": "drone",
    "name": "Reviver",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "drone/scarabeus": {
    "kind": "drone",
@@ -4598,28 +4343,28 @@
    "name": "Shai",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "drone/showdown": {
    "kind": "drone",
    "name": "Showdown",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "drone/wave": {
    "kind": "drone",
    "name": "Wave",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   },
   "drone/whiteout": {
    "kind": "drone",
    "name": "Whiteout",
    "changes": [],
    "latest": null,
-   "note": "No balance changes from 12.0 to 12.5"
+   "note": "No balance changes from 12.0 to 12.6"
   }
  }
 }

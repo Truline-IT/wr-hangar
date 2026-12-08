@@ -1,1023 +1,1129 @@
 {
- "updated": "2026-10-28",
+ "updated": "2026-12-08",
  "latest": {
-  "ver": "12.5",
-  "title": "Halloween Interlopers",
-  "date": "2026-10-21",
-  "url": "https://warrobots.com/news/1002-war-robots-12-5-update-notes",
+  "ver": "12.6",
+  "title": "Event: Winter Solstice",
+  "date": "2026-12-02",
+  "url": "https://warrobots.com/news/1007-war-robots-12-6-update-notes",
   "source": "Official update notes",
   "highlights": [
-   "New robot: Nekton (EvoLife flying tripod, 1 Heavy + 3 Light, 320,000 durability, 55 km/h). Abyss: takes flight with an Absorber shield for 10 s; every 25,000 damage taken adds 1 s, up to 8 s extra.",
-   "New weapons: Mesmer L/M/H, 600 m energy beam that stacks BLAST; 1690 / 2535 / 3380 damage per particle at full charge.",
-   "New drone: Object. New mothership: Roswell (lifts your robot above the deployment point, adds damage, turns damage taken into DoT).",
-   "New ultimate editions: Ultimate Loki (3 Light, 280,000 durability, 60 km/h) and Ultimate Gust (3289 per particle, 6 particles, 500 m).",
-   "New pilots: The Martian (Nekton, Mesmer L/H), Orson Barret (Ultimate Rhino, Ultimate Toxin/Venom), Darian Grief (Ultimate Loki, Ultimate Gust).",
-   "Unstable Conduit module: +35% extra durability, +20% speed for 6 s. Tactical Shift: Ground Zero, the centre of the map grants Aegis, damage resistance or repair.",
-   "Event: Halloween Interlopers runs from 27 October with daily rewards in the Event Hub. Finish it for the title HALLOWEEN INTERLOPER."
+   "New robot: Astra",
+   "New robot weapons: Anima (L, M, H)",
+   "New drone: Vela",
+   "New pilots: Theron Maro (Astra), Mark Maro (Ophan), AYGIR (Ultimate Fafnir)"
   ],
   "groups": [
-   {
-    "head": "Robots",
-    "items": [
-     {
-      "name": "Shoggoth",
-      "lines": [
-       "Durability: 300,000 → 250,000",
-       "Aegis capacity: 162,000 → 100,000",
-       "Aegis regeneration: 8100 → 6000",
-       "Built-in weapon damage per particle: 35,000 → 40,250",
-       "Line Of Sight duration: 4 s",
-       "Tracking Shot duration: 7 → 2 s"
-      ],
-      "mine": true,
-      "verdict": "mixed"
-     },
-     {
-      "name": "Anaksor",
-      "lines": [
-       "Durability: 330,000 → 260,000",
-       "Invisibility charges",
-       "- MK3: 3 → 2",
-       "- MK1-MK2: 2 → 1",
-       "Movement speed: 55 → 58 km/h",
-       "Built-in weapon damage per particle: 7500 → 4875"
-      ],
-      "mine": true,
-      "verdict": "mixed"
-     },
-     {
-      "name": "Ammit",
-      "lines": [
-       "Durability: 495,000 → 550,000",
-       "Movement speed: 52 → 35 km/h",
-       "Ability duration: 10 → 6 s",
-       "Ability cooldown: 8 → 13 s"
-      ],
-      "mine": true,
-      "verdict": "mixed"
-     },
-     {
-      "name": "Vector",
-      "lines": [
-       "Event Horizon Acceleration: -50% during activation"
-      ],
-      "mine": true,
-      "verdict": "nerf"
-     },
-     {
-      "name": "Lynx",
-      "lines": [
-       "Movement speed: 62 → 65 km/h"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     },
-     {
-      "name": "Imugi",
-      "lines": [
-       "Damage bonus: 5 → 10%",
-       "Movement speed: 50 → 52 km/h"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     },
-     {
-      "name": "Curie",
-      "lines": [
-       "Ability bonus durability: 150 → 155%"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     },
-     {
-      "name": "Dagon",
-      "lines": [
-       "Aegis capacity: 90,000 → 100,000",
-       "Aegis regeneration: 10,000 → 11,000"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     },
-     {
-      "name": "Shenlou",
-      "lines": [
-       "Aegis per blink: 40,000 → 50,000"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     },
-     {
-      "name": "Ochokochi",
-      "lines": [
-       "Durability: 300,000 → 320,000",
-       "DoT Damage Reduction: 40% → 45%"
-      ],
-      "mine": false,
-      "verdict": "buff"
-     },
-     {
-      "name": "Scorpion",
-      "lines": [
-       "Durability: 201,000 → 220,000"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     },
-     {
-      "name": "Typhon",
-      "lines": [
-       "Aegis capacity: 60,000 → 75,000",
-       "Aegis regeneration: 3960 → 4950",
-       "Aegis capacity to activate: 12000 → 15000"
-      ],
-      "mine": true,
-      "verdict": "mixed"
-     },
-     {
-      "name": "Ares",
-      "lines": [
-       "Durability: 155,700 → 165,000"
-      ],
-      "mine": false,
-      "verdict": "buff"
-     },
-     {
-      "name": "Invader",
-      "lines": [
-       "Durability: 427,700 → 450,000",
-       "Movement speed: 47 → 48 km/h",
-       "Incursion damage: 6000 → 7500"
-      ],
-      "mine": false,
-      "verdict": "buff"
-     },
-     {
-      "name": "Blitz",
-      "lines": [
-       "Durability: 201,000 → 220,000",
-       "Aegis capacity: 82,110 → 90,000"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     }
-    ]
-   },
-   {
-    "head": "Robot weapons",
-    "items": [
-     {
-      "name": "Iaraghi-L/M/H",
-      "lines": [
-       "Damage per particle:",
-       "- Iaraghi-L 22,500 → 15,750",
-       "- Iaraghi-M 33,750 → 23,625",
-       "- Iaraghi-H 45,000 → 31,500"
-      ],
-      "mine": false,
-      "verdict": "nerf"
-     },
-     {
-      "name": "Lumen-L/M/H",
-      "lines": [
-       "Damage per particle:",
-       "- Lumen-L: 650 → 1000",
-       "- Lumen-M: 975 → 1500",
-       "- Lumen-H: 1300 → 2000",
-       "Thermal Breach damage bonus per stack: 1.15 → 0.15"
-      ],
-      "mine": true,
-      "verdict": "mixed"
-     },
-     {
-      "name": "Voonith / Urhag / Shantak",
-      "lines": [
-       "Projectile speed: 1000 → 700 m/s",
-       "Shot interval: 0.8 → 2.2 s",
-       "Ammo 13 → 10",
-       "Reload amount: 3 → 1",
-       "Damage per particle:",
-       "- Voonith 7,500 → 8,438",
-       "- Shantak 11,250 → 12,656",
-       "- Urhag 15,000 → 16,875"
-      ],
-      "mine": true,
-      "verdict": "mixed"
-     },
-     {
-      "name": "Celsius / Fahrenheit / Kelvin",
-      "lines": [
-       "Shot interval: 0.07 → 0.15 s",
-       "Time to Overheat: 13 → 10 s",
-       "Damage per particle:",
-       "- Celsius 1350 → 1485",
-       "- Farenheit 2000 → 2223",
-       "- Kelvin 2650 → 2970"
-      ],
-      "mine": true,
-      "verdict": "mixed"
-     },
-     {
-      "name": "Velos / Machaira / Basileus",
-      "lines": [
-       "Reload interval: 5 → 7 s",
-       "Damage per particle:",
-       "- Velos 900 → 810",
-       "- Machaira 1350 → 1215",
-       "- Basileus 1800 → 1620"
-      ],
-      "mine": true,
-      "verdict": "nerf"
-     },
-     {
-      "name": "Hippo / Kroko / Liodari",
-      "lines": [
-       "Reload interval: 5 → 6 s",
-       "Damage per particle:",
-       "- Hippo 27,500 → 26,125",
-       "- Kroko 36,600 → 39,187",
-       "- Liodari 55,000 → 52,250"
-      ],
-      "mine": true,
-      "verdict": "mixed"
-     },
-     {
-      "name": "Boom / Bash / Pow",
-      "lines": [
-       "Reload interval: 7 → 10 s",
-       "Damage per particle:",
-       "- Pow 15,500 → 16,275",
-       "- Bash 23,250 → 24,412",
-       "- Boom 30,600 → 32,130"
-      ],
-      "mine": true,
-      "verdict": "mixed"
-     },
-     {
-      "name": "Shifang / Leiming / Fengbao",
-      "lines": [
-       "Damage per particle:",
-       "- Shifang 1260 → 1390",
-       "- Leiming 1985 → 2085",
-       "- Fengbao 2520 → 2770",
-       "Reload interval: 10 → 9 s"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     },
-     {
-      "name": "Tamer / Damper / Subduer",
-      "lines": [
-       "Damage per particle:",
-       "- Tamer 1700 → 1900",
-       "- Damper 2500 → 2800",
-       "- Subduer 3735 → 3800"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     },
-     {
-      "name": "Splinter / Shatter / Brisant",
-      "lines": [
-       "Damage per particle:",
-       "- Splinter 445 → 483",
-       "- Shatter 615 → 725",
-       "- Brisant 920 → 966",
-       "Reload interval: 5 → 4 s"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     },
-     {
-      "name": "Quarker / Atomizer / Nucleon",
-      "lines": [
-       "Damage per particle:",
-       "- Quarker 900 → 946",
-       "- Atomizer 1350 → 1420",
-       "- Nucleon 1800 → 2130",
-       "Time to Overheat: 5 → 6 s"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     },
-     {
-      "name": "Claw / Jaw / Talon",
-      "lines": [
-       "Damage per particle:",
-       "- Claw 1850 → 1960",
-       "- Jaw 2700 → 2860",
-       "- Talon 3600 → 3810",
-       "Reload interval: 5 → 4 s"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     },
-     {
-      "name": "Arbalest",
-      "lines": [
-       "Damage per particle: 2576 → 3025"
-      ],
-      "mine": false,
-      "verdict": "buff"
-     },
-     {
-      "name": "Hazard",
-      "lines": [
-       "Damage per particle: 4500 → 4956"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     },
-     {
-      "name": "Decay",
-      "lines": [
-       "Damage per particle: 5994 → 6608"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     },
-     {
-      "name": "Gust",
-      "lines": [
-       "Damage per particle: 1912 → 2656"
-      ],
-      "mine": false,
-      "verdict": "buff"
-     },
-     {
-      "name": "Storm",
-      "lines": [
-       "Damage per particle: 1912 → 2656"
-      ],
-      "mine": false,
-      "verdict": "buff"
-     },
-     {
-      "name": "Halo",
-      "lines": [
-       "Damage per particle: 1098 → 1155"
-      ],
-      "mine": false,
-      "verdict": "buff"
-     },
-     {
-      "name": "Corona",
-      "lines": [
-       "Damage per particle: 723 → 866"
-      ],
-      "mine": false,
-      "verdict": "buff"
-     },
-     {
-      "name": "Razdor",
-      "lines": [
-       "Damage per particle: 438 → 519"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     },
-     {
-      "name": "Smuta",
-      "lines": [
-       "Damage per particle: 653 → 692"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     },
-     {
-      "name": "Ksiphos",
-      "lines": [
-       "Damage per particle: 1832 → 1955"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     },
-     {
-      "name": "Labrys",
-      "lines": [
-       "Damage per particle: 2346 → 2,933"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     },
-     {
-      "name": "Pulsar",
-      "lines": [
-       "Damage per particle: 2781 → 3390"
-      ],
-      "mine": false,
-      "verdict": "buff"
-     },
-     {
-      "name": "Hussar",
-      "lines": [
-       "Damage per particle: 4900 → 5062"
-      ],
-      "mine": false,
-      "verdict": "buff"
-     },
-     {
-      "name": "Spike",
-      "lines": [
-       "Damage per particle: 15,000 → 17,850"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     },
-     {
-      "name": "Stake",
-      "lines": [
-       "Damage per particle: 19,600 → 23,800"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     },
-     {
-      "name": "Scourge",
-      "lines": [
-       "Damage per particle: 630 → 850"
-      ],
-      "mine": false,
-      "verdict": "buff"
-     },
-     {
-      "name": "Calamity",
-      "lines": [
-       "Damage per particle: 1043 → 1134"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     },
-     {
-      "name": "Yeoje",
-      "lines": [
-       "Damage per particle: 1317 → 1507"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     },
-     {
-      "name": "Hwangje",
-      "lines": [
-       "Damage per particle: 1594 → 2010"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     },
-     {
-      "name": "Toxin",
-      "lines": [
-       "Damage per particle: 297 → 313"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     },
-     {
-      "name": "Venom",
-      "lines": [
-       "Damage per particle: 446 → 469"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     },
-     {
-      "name": "Wasp",
-      "lines": [
-       "Damage per particle: 6274 → 6450"
-      ],
-      "mine": false,
-      "verdict": "buff"
-     }
-    ]
-   },
-   {
-    "head": "Drones",
-    "items": [
-     {
-      "name": "Lar",
-      "lines": [
-       "On Robot Shooting: Deathmark: 15% → 10%",
-       "On Kill: Fix: 8% → 10%"
-      ],
-      "mine": false,
-      "verdict": "mixed"
-     },
-     {
-      "name": "Fhtagn",
-      "lines": [
-       "On Tracked Kill: Damage: 10% → 7%",
-       "Improved Regenerating Aegis: 5% → 2,5%"
-      ],
-      "mine": false,
-      "verdict": "mixed"
-     },
-     {
-      "name": "Tensor",
-      "lines": [
-       "Flamethrower:",
-       "Flamethrower Damage per particle: 800 → 650",
-       "AoE radius:  20 → 12 m",
-       "Overheat delay: 0.5 → 1 s",
-       "Shot interval 0.05 → 0.1 s",
-       "While Reflector: Armor Plates: 15% → 10%",
-       "Gray Damage Decrease Duration: 5 → 3 s"
-      ],
-      "mine": false,
-      "verdict": "nerf"
-     },
-     {
-      "name": "Myia",
-      "lines": [
-       "Corrosion Machine Gun damage per particle: 3600 → 1500",
-       "On Invisibility: Fix: 15% → 10%"
-      ],
-      "mine": false,
-      "verdict": "nerf"
-     },
-     {
-      "name": "Hawkeye",
-      "lines": [
-       "Magnetic Inspection: 50% → 40%",
-       "Gray Damage Resistance: 10 → 5%"
-      ],
-      "mine": false,
-      "verdict": "nerf"
-     },
-     {
-      "name": "Seeker",
-      "lines": [
-       "Counterblind radius: 500 → 300 m",
-       "Quantum Sensor: 200 → 150 m"
-      ],
-      "mine": true,
-      "verdict": "nerf"
-     }
-    ]
-   },
-   {
-    "head": "Robot pilots",
-    "items": [
-     {
-      "name": "Ines Diaz (Vulcan)",
-      "lines": [
-       "Precision Focus: 15% → 12%",
-       "Rhythm Sync: 25% → 20%",
-       "Special skills do not apply to Lumen-H"
-      ],
-      "mine": true,
-      "verdict": "nerf"
-     },
-     {
-      "name": "Baek Taejun (Shoggoth)",
-      "lines": [
-       "Taejun's Audacity: 10 → 5%",
-       "Taejun's Awareness: 10% → 12%",
-       "Special skills do not apply to Voonith"
-      ],
-      "mine": true,
-      "verdict": "mixed"
-     },
-     {
-      "name": "Alex Tav (Anaksor)",
-      "lines": [
-       "Improved Barrage: 15% → 10%",
-       "Gigantomania: 15 → 10%",
-       "Special skills do not apply to Velos"
-      ],
-      "mine": true,
-      "verdict": "nerf"
-     },
-     {
-      "name": "Vorren Kaal (Princeps)",
-      "lines": [
-       "Stasis Reserve: 2 → 1"
-      ],
-      "mine": true,
-      "verdict": "nerf"
-     },
-     {
-      "name": "Chef Broil (Atlas)",
-      "lines": [
-       "Rapid Stir: 15% → 12%",
-       "Heavy Plating cooldown: 30 → 35 s"
-      ],
-      "mine": true,
-      "verdict": "nerf"
-     },
-     {
-      "name": "Sigrid Solmer (Bjorn)",
-      "lines": [
-       "Strength of Spirit: 13% → 10%",
-       "Bear Skin: 35 → 25"
-      ],
-      "mine": false,
-      "verdict": "nerf"
-     },
-     {
-      "name": "Donnie Woo (Dedopali)",
-      "lines": [
-       "Special skills do not apply to Iaraghi-M"
-      ],
-      "mine": false,
-      "verdict": "nerf"
-     },
-     {
-      "name": "Andor Miharr (Ultimate Shell)",
-      "lines": [
-       "Special skills do not apply to Cryo & Ultimate Cryo"
-      ],
-      "mine": true,
-      "verdict": "nerf"
-     },
-     {
-      "name": "Nadir Rakhim (Fang)",
-      "lines": [
-       "Special skills do not apply to Harmattan-L & Harmattan-H"
-      ],
-      "mine": false,
-      "verdict": "nerf"
-     },
-     {
-      "name": "Kai Ruo (Vector)",
-      "lines": [
-       "Special skills do not apply to Kelvin"
-      ],
-      "mine": true,
-      "verdict": "nerf"
-     },
-     {
-      "name": "Nika Schum (Vector)",
-      "lines": [
-       "Special skills do not apply to Kelvin"
-      ],
-      "mine": true,
-      "verdict": "nerf"
-     },
-     {
-      "name": "Single Malt (Anaksor)",
-      "lines": [
-       "Special skills do not apply to Velos"
-      ],
-      "mine": true,
-      "verdict": "nerf"
-     },
-     {
-      "name": "Mei Lan (Ammit)",
-      "lines": [
-       "Special skills do not apply to Liodari"
-      ],
-      "mine": true,
-      "verdict": "nerf"
-     },
-     {
-      "name": "Basil Lapatte",
-      "lines": [
-       "Special skills won’t work on weapons released after 12.4"
-      ],
-      "mine": false,
-      "verdict": "change"
-     },
-     {
-      "name": "Midea Nerium",
-      "lines": [
-       "Special skills won’t work on weapons released after 12.4"
-      ],
-      "mine": false,
-      "verdict": "change"
-     },
-     {
-      "name": "Raphael Petit",
-      "lines": [
-       "Special skills won’t work on weapons released after 12.4"
-      ],
-      "mine": false,
-      "verdict": "change"
-     },
-     {
-      "name": "Eddie Noll",
-      "lines": [
-       "Special skills won’t work on weapons released after 12.4"
-      ],
-      "mine": true,
-      "verdict": "change"
-     },
-     {
-      "name": "Otto Schreyer",
-      "lines": [
-       "Special skills won’t work on weapons released after 12.4"
-      ],
-      "mine": true,
-      "verdict": "change"
-     },
-     {
-      "name": "Peregrin Raine",
-      "lines": [
-       "Special skills won’t work on weapons released after 12.4"
-      ],
-      "mine": false,
-      "verdict": "change"
-     },
-     {
-      "name": "Kate O'Donnel",
-      "lines": [
-       "Special skills won’t work on weapons released after 12.4"
-      ],
-      "mine": false,
-      "verdict": "change"
-     }
-    ]
-   },
-   {
-    "head": "Titans",
-    "items": [
-     {
-      "name": "Princeps",
-      "lines": [
-       "Durability: 625,000 → 656,250",
-       "Nullfield duration: 10 → 6 s",
-       "Nullfield cooldown: 12 → 15 s"
-      ],
-      "mine": false,
-      "verdict": "mixed"
-     },
-     {
-      "name": "Atlas",
-      "lines": [
-       "Ascension frontal Absorber duration:  7 → 5 s",
-       "Maximum durability bonus from Absorber: 150,000 → 120,000"
-      ],
-      "mine": true,
-      "verdict": "nerf"
-     },
-     {
-      "name": "Heimdall",
-      "lines": [
-       "Durability: 701,518 → 750,000",
-       "Golden Horn cooldown: 10 → 8 s"
-      ],
-      "mine": false,
-      "verdict": "buff"
-     },
-     {
-      "name": "Sirius",
-      "lines": [
-       "Durability: 850,000 → 890,000",
-       "Remote Restore Cooldown: 18 → 16 s",
-       "Remote Assault Cooldown: 15 → 13 s"
-      ],
-      "mine": false,
-      "verdict": "buff"
-     },
-     {
-      "name": "Aether",
-      "lines": [
-       "Durability: 506,000 → 550,000",
-       "Skyward cooldown 18 → 16 s",
-       "Vigour cooldown: 18 → 16 s"
-      ],
-      "mine": false,
-      "verdict": "buff"
-     },
-     {
-      "name": "Newton",
-      "lines": [
-       "Movement speed: 45 → 47 km/h"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     },
-     {
-      "name": "Rook",
-      "lines": [
-       "Durability: 753,000 → 800,000",
-       "Castling cooldown: 15 → 13 s"
-      ],
-      "mine": false,
-      "verdict": "buff"
-     },
-     {
-      "name": "Bjorn",
-      "lines": [
-       "Built-in weapon damage per particle: 30,000 → 19,500",
-       "Aegis capacity: 380,000 → 150,000"
-      ],
-      "mine": false,
-      "verdict": "nerf"
-     }
-    ]
-   },
-   {
-    "head": "Titan weapons",
-    "items": [
-     {
-      "name": "Furnace / Torch",
-      "lines": [
-       "Damage per particle:",
-       "- Furnace 1925 → 1310",
-       "- Torch 1540 → 870",
-       "Reload interval: 9 → 8 s"
-      ],
-      "mine": true,
-      "verdict": "mixed"
-     },
-     {
-      "name": "Venire / Vincere",
-      "lines": [
-       "AoE radius: 7 → 8 m",
-       "Horizontal & Vertical dispersion: 0.025 → 0.04",
-       "Damage per particle:",
-       "- Venire 2250 → 1720",
-       "- Vincere 1925 → 1145"
-      ],
-      "mine": false,
-      "verdict": "mixed"
-     },
-     {
-      "name": "Chasm / Void",
-      "lines": [
-       "Shot interval: 0.8 → 0.7 s",
-       "Damage per particle: 1300 → 995"
-      ],
-      "mine": true,
-      "verdict": "mixed"
-     },
-     {
-      "name": "Tonans / Fulgur",
-      "lines": [
-       "Damage per particle:",
-       "- Tonans  3270 → 3967",
-       "- Fulgur 2519 → 2645"
-      ],
-      "mine": false,
-      "verdict": "buff"
-     },
-     {
-      "name": "Dazzler / Lantern",
-      "lines": [
-       "Damage per particle:",
-       "- Dazzler : 1166 → 1545",
-       "- Lantern : 980 → 1030"
-      ],
-      "mine": false,
-      "verdict": "buff"
-     },
-     {
-      "name": "Huginn / Muninn",
-      "lines": [
-       "Damage per particle:",
-       "- Huginn 2570 → 3071",
-       "- Muninn 1950 → 2048"
-      ],
-      "mine": false,
-      "verdict": "buff"
-     },
-     {
-      "name": "Cyclone",
-      "lines": [
-       "Damage per particle: 702 → 853"
-      ],
-      "mine": false,
-      "verdict": "buff"
-     },
-     {
-      "name": "Krait",
-      "lines": [
-       "Damage per particle: 1818 → 1947"
-      ],
-      "mine": false,
-      "verdict": "buff"
-     },
-     {
-      "name": "Glaive",
-      "lines": [
-       "Damage per particle: 9975 → 11025"
-      ],
-      "mine": false,
-      "verdict": "buff"
-     },
-     {
-      "name": "Arbiter",
-      "lines": [
-       "Damage per particle: 2800 → 3150"
-      ],
-      "mine": false,
-      "verdict": "buff"
-     },
-     {
-      "name": "Evora",
-      "lines": [
-       "Damage per particle: 1290 → 1147"
-      ],
-      "mine": false,
-      "verdict": "nerf"
-     },
-     {
-      "name": "Oxy",
-      "lines": [
-       "Damage per particle: 3303 → 2891"
-      ],
-      "mine": true,
-      "verdict": "nerf"
-     },
-     {
-      "name": "Discordia",
-      "lines": [
-       "Damage per particle: 1364 → 1566"
-      ],
-      "mine": true,
-      "verdict": "buff"
-     },
-     {
-      "name": "Bulava",
-      "lines": [
-       "Damage per particle: 2700 → 3300"
-      ],
-      "mine": false,
-      "verdict": "buff"
-     },
-     {
-      "name": "Squall",
-      "lines": [
-       "Damage per particle: 890 → 960"
-      ],
-      "mine": false,
-      "verdict": "buff"
-     }
-    ]
-   },
-   {
-    "head": "Motherships",
-    "items": [
-     {
-      "name": "Stealther",
-      "lines": [
-       "Stealth Duration: 6 → 4 s",
-       "Repairable Durability: 17% → 10%"
-      ],
-      "mine": false,
-      "verdict": "nerf"
-     },
-     {
-      "name": "R’lyeh",
-      "lines": [
-       "Damage: 43,200 → 67,500",
-       "Damage to Maximum Durability: 2,5% → 4%",
-       "Duration: 9 → 10 s"
-      ],
-      "mine": false,
-      "verdict": "mixed"
-     },
-     {
-      "name": "Bifrost",
-      "lines": [
-       "Defense Points: 65 → 55",
-       "Defense Points accumulation duration: 7 → 3 s",
-       "Stack decay rate: 4 → 3 s",
-       "Time with Max Stacks: 3 → 2 s"
-      ],
-      "mine": false,
-      "verdict": "nerf"
-     },
-     {
-      "name": "Keel",
-      "lines": [
-       "Titan damage modifier: 240% → 200%",
-       "Damage: 50,000 → 40,000",
-       "Sequence shot interval: 2,2,2 → 3,3,3"
-      ],
-      "mine": false,
-      "verdict": "nerf"
-     }
-    ]
-   },
    {
     "head": "Fixes",
     "items": [
      {
-      "name": "Fixed an issue where \"For Enemy Slowdown: Damage Reduction\" of Scales drone did not work",
+      "name": "Fixed an issue where active module Shieldbreaker did not work on Mesmer weapons.",
       "lines": [],
       "mine": false
      },
      {
-      "name": "Fixed an issue where robots and titans with STASIS BARRIER lost durability that they had repaired after the ability activation",
+      "name": "Fixed an issue where Iaraghi weapons were clipping into the textures of certain robots.",
       "lines": [],
       "mine": false
      },
      {
-      "name": "Fixed an issue where robots with energy shields might lost the shield capacity event under the effect of Phase Shift or Phase Exile",
+      "name": "Fixed an issue where the player name shifted on mobile platforms after playing on consoles.",
       "lines": [],
       "mine": false
      },
      {
-      "name": "Fixed an issue where critical legs damage visual effects would not appear on Ultimate Rhino",
+      "name": "Fixed an issue where Andor Miharr’s ability stopped providing a buff to the Rime weapon.",
+      "lines": [],
+      "mine": false
+     },
+     {
+      "name": "Fixed an issue where Leonid Kennedy incorrectly increased Arthur's speed.",
+      "lines": [],
+      "mine": false
+     },
+     {
+      "name": "More News",
+      "lines": [],
+      "mine": false
+     },
+     {
+      "name": "WAR ROBOTS 12.5 UPDATE NOTES",
+      "lines": [],
+      "mine": false
+     },
+     {
+      "name": "Update Notes",
+      "lines": [],
+      "mine": false
+     },
+     {
+      "name": "26.10.2026",
+      "lines": [],
+      "mine": false
+     },
+     {
+      "name": "WAR ROBOTS 12.4 UPDATE NOTES",
+      "lines": [],
+      "mine": false
+     },
+     {
+      "name": "Update Notes",
+      "lines": [],
+      "mine": false
+     },
+     {
+      "name": "26.10.2026",
+      "lines": [],
+      "mine": false
+     },
+     {
+      "name": "Dive into the new update.",
+      "lines": [],
+      "mine": false
+     },
+     {
+      "name": "WAR ROBOTS 12.3 UPDATE NOTES",
+      "lines": [],
+      "mine": false
+     },
+     {
+      "name": "Update Notes",
+      "lines": [],
+      "mine": false
+     },
+     {
+      "name": "03.08.2026",
+      "lines": [],
+      "mine": false
+     },
+     {
+      "name": "Home",
       "lines": [],
       "mine": false
      }
     ]
    }
-  ]
+  ],
+  "auto": true
  },
  "older": [],
  "archive": [
+  {
+   "ver": "12.5",
+   "title": "Halloween Interlopers",
+   "date": "2026-10-21",
+   "url": "https://warrobots.com/news/1002-war-robots-12-5-update-notes",
+   "source": "Official update notes",
+   "highlights": [
+    "New robot: Nekton (EvoLife flying tripod, 1 Heavy + 3 Light, 320,000 durability, 55 km/h). Abyss: takes flight with an Absorber shield for 10 s; every 25,000 damage taken adds 1 s, up to 8 s extra.",
+    "New weapons: Mesmer L/M/H, 600 m energy beam that stacks BLAST; 1690 / 2535 / 3380 damage per particle at full charge.",
+    "New drone: Object. New mothership: Roswell (lifts your robot above the deployment point, adds damage, turns damage taken into DoT).",
+    "New ultimate editions: Ultimate Loki (3 Light, 280,000 durability, 60 km/h) and Ultimate Gust (3289 per particle, 6 particles, 500 m).",
+    "New pilots: The Martian (Nekton, Mesmer L/H), Orson Barret (Ultimate Rhino, Ultimate Toxin/Venom), Darian Grief (Ultimate Loki, Ultimate Gust).",
+    "Unstable Conduit module: +35% extra durability, +20% speed for 6 s. Tactical Shift: Ground Zero, the centre of the map grants Aegis, damage resistance or repair.",
+    "Event: Halloween Interlopers runs from 27 October with daily rewards in the Event Hub. Finish it for the title HALLOWEEN INTERLOPER."
+   ],
+   "groups": [
+    {
+     "head": "Robots",
+     "items": [
+      {
+       "name": "Shoggoth",
+       "lines": [
+        "Durability: 300,000 → 250,000",
+        "Aegis capacity: 162,000 → 100,000",
+        "Aegis regeneration: 8100 → 6000",
+        "Built-in weapon damage per particle: 35,000 → 40,250",
+        "Line Of Sight duration: 4 s",
+        "Tracking Shot duration: 7 → 2 s"
+       ],
+       "mine": true,
+       "verdict": "mixed"
+      },
+      {
+       "name": "Anaksor",
+       "lines": [
+        "Durability: 330,000 → 260,000",
+        "Invisibility charges",
+        "- MK3: 3 → 2",
+        "- MK1-MK2: 2 → 1",
+        "Movement speed: 55 → 58 km/h",
+        "Built-in weapon damage per particle: 7500 → 4875"
+       ],
+       "mine": true,
+       "verdict": "mixed"
+      },
+      {
+       "name": "Ammit",
+       "lines": [
+        "Durability: 495,000 → 550,000",
+        "Movement speed: 52 → 35 km/h",
+        "Ability duration: 10 → 6 s",
+        "Ability cooldown: 8 → 13 s"
+       ],
+       "mine": true,
+       "verdict": "mixed"
+      },
+      {
+       "name": "Vector",
+       "lines": [
+        "Event Horizon Acceleration: -50% during activation"
+       ],
+       "mine": true,
+       "verdict": "nerf"
+      },
+      {
+       "name": "Lynx",
+       "lines": [
+        "Movement speed: 62 → 65 km/h"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      },
+      {
+       "name": "Imugi",
+       "lines": [
+        "Damage bonus: 5 → 10%",
+        "Movement speed: 50 → 52 km/h"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      },
+      {
+       "name": "Curie",
+       "lines": [
+        "Ability bonus durability: 150 → 155%"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      },
+      {
+       "name": "Dagon",
+       "lines": [
+        "Aegis capacity: 90,000 → 100,000",
+        "Aegis regeneration: 10,000 → 11,000"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      },
+      {
+       "name": "Shenlou",
+       "lines": [
+        "Aegis per blink: 40,000 → 50,000"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      },
+      {
+       "name": "Ochokochi",
+       "lines": [
+        "Durability: 300,000 → 320,000",
+        "DoT Damage Reduction: 40% → 45%"
+       ],
+       "mine": false,
+       "verdict": "buff"
+      },
+      {
+       "name": "Scorpion",
+       "lines": [
+        "Durability: 201,000 → 220,000"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      },
+      {
+       "name": "Typhon",
+       "lines": [
+        "Aegis capacity: 60,000 → 75,000",
+        "Aegis regeneration: 3960 → 4950",
+        "Aegis capacity to activate: 12000 → 15000"
+       ],
+       "mine": true,
+       "verdict": "mixed"
+      },
+      {
+       "name": "Ares",
+       "lines": [
+        "Durability: 155,700 → 165,000"
+       ],
+       "mine": false,
+       "verdict": "buff"
+      },
+      {
+       "name": "Invader",
+       "lines": [
+        "Durability: 427,700 → 450,000",
+        "Movement speed: 47 → 48 km/h",
+        "Incursion damage: 6000 → 7500"
+       ],
+       "mine": false,
+       "verdict": "buff"
+      },
+      {
+       "name": "Blitz",
+       "lines": [
+        "Durability: 201,000 → 220,000",
+        "Aegis capacity: 82,110 → 90,000"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      }
+     ]
+    },
+    {
+     "head": "Robot weapons",
+     "items": [
+      {
+       "name": "Iaraghi-L/M/H",
+       "lines": [
+        "Damage per particle:",
+        "- Iaraghi-L 22,500 → 15,750",
+        "- Iaraghi-M 33,750 → 23,625",
+        "- Iaraghi-H 45,000 → 31,500"
+       ],
+       "mine": false,
+       "verdict": "nerf"
+      },
+      {
+       "name": "Lumen-L/M/H",
+       "lines": [
+        "Damage per particle:",
+        "- Lumen-L: 650 → 1000",
+        "- Lumen-M: 975 → 1500",
+        "- Lumen-H: 1300 → 2000",
+        "Thermal Breach damage bonus per stack: 1.15 → 0.15"
+       ],
+       "mine": true,
+       "verdict": "mixed"
+      },
+      {
+       "name": "Voonith / Urhag / Shantak",
+       "lines": [
+        "Projectile speed: 1000 → 700 m/s",
+        "Shot interval: 0.8 → 2.2 s",
+        "Ammo 13 → 10",
+        "Reload amount: 3 → 1",
+        "Damage per particle:",
+        "- Voonith 7,500 → 8,438",
+        "- Shantak 11,250 → 12,656",
+        "- Urhag 15,000 → 16,875"
+       ],
+       "mine": true,
+       "verdict": "mixed"
+      },
+      {
+       "name": "Celsius / Fahrenheit / Kelvin",
+       "lines": [
+        "Shot interval: 0.07 → 0.15 s",
+        "Time to Overheat: 13 → 10 s",
+        "Damage per particle:",
+        "- Celsius 1350 → 1485",
+        "- Farenheit 2000 → 2223",
+        "- Kelvin 2650 → 2970"
+       ],
+       "mine": true,
+       "verdict": "mixed"
+      },
+      {
+       "name": "Velos / Machaira / Basileus",
+       "lines": [
+        "Reload interval: 5 → 7 s",
+        "Damage per particle:",
+        "- Velos 900 → 810",
+        "- Machaira 1350 → 1215",
+        "- Basileus 1800 → 1620"
+       ],
+       "mine": true,
+       "verdict": "nerf"
+      },
+      {
+       "name": "Hippo / Kroko / Liodari",
+       "lines": [
+        "Reload interval: 5 → 6 s",
+        "Damage per particle:",
+        "- Hippo 27,500 → 26,125",
+        "- Kroko 36,600 → 39,187",
+        "- Liodari 55,000 → 52,250"
+       ],
+       "mine": true,
+       "verdict": "mixed"
+      },
+      {
+       "name": "Boom / Bash / Pow",
+       "lines": [
+        "Reload interval: 7 → 10 s",
+        "Damage per particle:",
+        "- Pow 15,500 → 16,275",
+        "- Bash 23,250 → 24,412",
+        "- Boom 30,600 → 32,130"
+       ],
+       "mine": true,
+       "verdict": "mixed"
+      },
+      {
+       "name": "Shifang / Leiming / Fengbao",
+       "lines": [
+        "Damage per particle:",
+        "- Shifang 1260 → 1390",
+        "- Leiming 1985 → 2085",
+        "- Fengbao 2520 → 2770",
+        "Reload interval: 10 → 9 s"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      },
+      {
+       "name": "Tamer / Damper / Subduer",
+       "lines": [
+        "Damage per particle:",
+        "- Tamer 1700 → 1900",
+        "- Damper 2500 → 2800",
+        "- Subduer 3735 → 3800"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      },
+      {
+       "name": "Splinter / Shatter / Brisant",
+       "lines": [
+        "Damage per particle:",
+        "- Splinter 445 → 483",
+        "- Shatter 615 → 725",
+        "- Brisant 920 → 966",
+        "Reload interval: 5 → 4 s"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      },
+      {
+       "name": "Quarker / Atomizer / Nucleon",
+       "lines": [
+        "Damage per particle:",
+        "- Quarker 900 → 946",
+        "- Atomizer 1350 → 1420",
+        "- Nucleon 1800 → 2130",
+        "Time to Overheat: 5 → 6 s"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      },
+      {
+       "name": "Claw / Jaw / Talon",
+       "lines": [
+        "Damage per particle:",
+        "- Claw 1850 → 1960",
+        "- Jaw 2700 → 2860",
+        "- Talon 3600 → 3810",
+        "Reload interval: 5 → 4 s"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      },
+      {
+       "name": "Arbalest",
+       "lines": [
+        "Damage per particle: 2576 → 3025"
+       ],
+       "mine": false,
+       "verdict": "buff"
+      },
+      {
+       "name": "Hazard",
+       "lines": [
+        "Damage per particle: 4500 → 4956"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      },
+      {
+       "name": "Decay",
+       "lines": [
+        "Damage per particle: 5994 → 6608"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      },
+      {
+       "name": "Gust",
+       "lines": [
+        "Damage per particle: 1912 → 2656"
+       ],
+       "mine": false,
+       "verdict": "buff"
+      },
+      {
+       "name": "Storm",
+       "lines": [
+        "Damage per particle: 1912 → 2656"
+       ],
+       "mine": false,
+       "verdict": "buff"
+      },
+      {
+       "name": "Halo",
+       "lines": [
+        "Damage per particle: 1098 → 1155"
+       ],
+       "mine": false,
+       "verdict": "buff"
+      },
+      {
+       "name": "Corona",
+       "lines": [
+        "Damage per particle: 723 → 866"
+       ],
+       "mine": false,
+       "verdict": "buff"
+      },
+      {
+       "name": "Razdor",
+       "lines": [
+        "Damage per particle: 438 → 519"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      },
+      {
+       "name": "Smuta",
+       "lines": [
+        "Damage per particle: 653 → 692"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      },
+      {
+       "name": "Ksiphos",
+       "lines": [
+        "Damage per particle: 1832 → 1955"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      },
+      {
+       "name": "Labrys",
+       "lines": [
+        "Damage per particle: 2346 → 2,933"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      },
+      {
+       "name": "Pulsar",
+       "lines": [
+        "Damage per particle: 2781 → 3390"
+       ],
+       "mine": false,
+       "verdict": "buff"
+      },
+      {
+       "name": "Hussar",
+       "lines": [
+        "Damage per particle: 4900 → 5062"
+       ],
+       "mine": false,
+       "verdict": "buff"
+      },
+      {
+       "name": "Spike",
+       "lines": [
+        "Damage per particle: 15,000 → 17,850"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      },
+      {
+       "name": "Stake",
+       "lines": [
+        "Damage per particle: 19,600 → 23,800"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      },
+      {
+       "name": "Scourge",
+       "lines": [
+        "Damage per particle: 630 → 850"
+       ],
+       "mine": false,
+       "verdict": "buff"
+      },
+      {
+       "name": "Calamity",
+       "lines": [
+        "Damage per particle: 1043 → 1134"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      },
+      {
+       "name": "Yeoje",
+       "lines": [
+        "Damage per particle: 1317 → 1507"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      },
+      {
+       "name": "Hwangje",
+       "lines": [
+        "Damage per particle: 1594 → 2010"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      },
+      {
+       "name": "Toxin",
+       "lines": [
+        "Damage per particle: 297 → 313"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      },
+      {
+       "name": "Venom",
+       "lines": [
+        "Damage per particle: 446 → 469"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      },
+      {
+       "name": "Wasp",
+       "lines": [
+        "Damage per particle: 6274 → 6450"
+       ],
+       "mine": false,
+       "verdict": "buff"
+      }
+     ]
+    },
+    {
+     "head": "Drones",
+     "items": [
+      {
+       "name": "Lar",
+       "lines": [
+        "On Robot Shooting: Deathmark: 15% → 10%",
+        "On Kill: Fix: 8% → 10%"
+       ],
+       "mine": false,
+       "verdict": "mixed"
+      },
+      {
+       "name": "Fhtagn",
+       "lines": [
+        "On Tracked Kill: Damage: 10% → 7%",
+        "Improved Regenerating Aegis: 5% → 2,5%"
+       ],
+       "mine": false,
+       "verdict": "mixed"
+      },
+      {
+       "name": "Tensor",
+       "lines": [
+        "Flamethrower:",
+        "Flamethrower Damage per particle: 800 → 650",
+        "AoE radius:  20 → 12 m",
+        "Overheat delay: 0.5 → 1 s",
+        "Shot interval 0.05 → 0.1 s",
+        "While Reflector: Armor Plates: 15% → 10%",
+        "Gray Damage Decrease Duration: 5 → 3 s"
+       ],
+       "mine": false,
+       "verdict": "nerf"
+      },
+      {
+       "name": "Myia",
+       "lines": [
+        "Corrosion Machine Gun damage per particle: 3600 → 1500",
+        "On Invisibility: Fix: 15% → 10%"
+       ],
+       "mine": false,
+       "verdict": "nerf"
+      },
+      {
+       "name": "Hawkeye",
+       "lines": [
+        "Magnetic Inspection: 50% → 40%",
+        "Gray Damage Resistance: 10 → 5%"
+       ],
+       "mine": false,
+       "verdict": "nerf"
+      },
+      {
+       "name": "Seeker",
+       "lines": [
+        "Counterblind radius: 500 → 300 m",
+        "Quantum Sensor: 200 → 150 m"
+       ],
+       "mine": true,
+       "verdict": "nerf"
+      }
+     ]
+    },
+    {
+     "head": "Robot pilots",
+     "items": [
+      {
+       "name": "Ines Diaz (Vulcan)",
+       "lines": [
+        "Precision Focus: 15% → 12%",
+        "Rhythm Sync: 25% → 20%",
+        "Special skills do not apply to Lumen-H"
+       ],
+       "mine": true,
+       "verdict": "nerf"
+      },
+      {
+       "name": "Baek Taejun (Shoggoth)",
+       "lines": [
+        "Taejun's Audacity: 10 → 5%",
+        "Taejun's Awareness: 10% → 12%",
+        "Special skills do not apply to Voonith"
+       ],
+       "mine": true,
+       "verdict": "mixed"
+      },
+      {
+       "name": "Alex Tav (Anaksor)",
+       "lines": [
+        "Improved Barrage: 15% → 10%",
+        "Gigantomania: 15 → 10%",
+        "Special skills do not apply to Velos"
+       ],
+       "mine": true,
+       "verdict": "nerf"
+      },
+      {
+       "name": "Vorren Kaal (Princeps)",
+       "lines": [
+        "Stasis Reserve: 2 → 1"
+       ],
+       "mine": true,
+       "verdict": "nerf"
+      },
+      {
+       "name": "Chef Broil (Atlas)",
+       "lines": [
+        "Rapid Stir: 15% → 12%",
+        "Heavy Plating cooldown: 30 → 35 s"
+       ],
+       "mine": true,
+       "verdict": "nerf"
+      },
+      {
+       "name": "Sigrid Solmer (Bjorn)",
+       "lines": [
+        "Strength of Spirit: 13% → 10%",
+        "Bear Skin: 35 → 25"
+       ],
+       "mine": false,
+       "verdict": "nerf"
+      },
+      {
+       "name": "Donnie Woo (Dedopali)",
+       "lines": [
+        "Special skills do not apply to Iaraghi-M"
+       ],
+       "mine": false,
+       "verdict": "nerf"
+      },
+      {
+       "name": "Andor Miharr (Ultimate Shell)",
+       "lines": [
+        "Special skills do not apply to Cryo & Ultimate Cryo"
+       ],
+       "mine": true,
+       "verdict": "nerf"
+      },
+      {
+       "name": "Nadir Rakhim (Fang)",
+       "lines": [
+        "Special skills do not apply to Harmattan-L & Harmattan-H"
+       ],
+       "mine": false,
+       "verdict": "nerf"
+      },
+      {
+       "name": "Kai Ruo (Vector)",
+       "lines": [
+        "Special skills do not apply to Kelvin"
+       ],
+       "mine": true,
+       "verdict": "nerf"
+      },
+      {
+       "name": "Nika Schum (Vector)",
+       "lines": [
+        "Special skills do not apply to Kelvin"
+       ],
+       "mine": true,
+       "verdict": "nerf"
+      },
+      {
+       "name": "Single Malt (Anaksor)",
+       "lines": [
+        "Special skills do not apply to Velos"
+       ],
+       "mine": true,
+       "verdict": "nerf"
+      },
+      {
+       "name": "Mei Lan (Ammit)",
+       "lines": [
+        "Special skills do not apply to Liodari"
+       ],
+       "mine": true,
+       "verdict": "nerf"
+      },
+      {
+       "name": "Basil Lapatte",
+       "lines": [
+        "Special skills won’t work on weapons released after 12.4"
+       ],
+       "mine": false,
+       "verdict": "change"
+      },
+      {
+       "name": "Midea Nerium",
+       "lines": [
+        "Special skills won’t work on weapons released after 12.4"
+       ],
+       "mine": false,
+       "verdict": "change"
+      },
+      {
+       "name": "Raphael Petit",
+       "lines": [
+        "Special skills won’t work on weapons released after 12.4"
+       ],
+       "mine": false,
+       "verdict": "change"
+      },
+      {
+       "name": "Eddie Noll",
+       "lines": [
+        "Special skills won’t work on weapons released after 12.4"
+       ],
+       "mine": true,
+       "verdict": "change"
+      },
+      {
+       "name": "Otto Schreyer",
+       "lines": [
+        "Special skills won’t work on weapons released after 12.4"
+       ],
+       "mine": true,
+       "verdict": "change"
+      },
+      {
+       "name": "Peregrin Raine",
+       "lines": [
+        "Special skills won’t work on weapons released after 12.4"
+       ],
+       "mine": false,
+       "verdict": "change"
+      },
+      {
+       "name": "Kate O'Donnel",
+       "lines": [
+        "Special skills won’t work on weapons released after 12.4"
+       ],
+       "mine": false,
+       "verdict": "change"
+      }
+     ]
+    },
+    {
+     "head": "Titans",
+     "items": [
+      {
+       "name": "Princeps",
+       "lines": [
+        "Durability: 625,000 → 656,250",
+        "Nullfield duration: 10 → 6 s",
+        "Nullfield cooldown: 12 → 15 s"
+       ],
+       "mine": false,
+       "verdict": "mixed"
+      },
+      {
+       "name": "Atlas",
+       "lines": [
+        "Ascension frontal Absorber duration:  7 → 5 s",
+        "Maximum durability bonus from Absorber: 150,000 → 120,000"
+       ],
+       "mine": true,
+       "verdict": "nerf"
+      },
+      {
+       "name": "Heimdall",
+       "lines": [
+        "Durability: 701,518 → 750,000",
+        "Golden Horn cooldown: 10 → 8 s"
+       ],
+       "mine": false,
+       "verdict": "buff"
+      },
+      {
+       "name": "Sirius",
+       "lines": [
+        "Durability: 850,000 → 890,000",
+        "Remote Restore Cooldown: 18 → 16 s",
+        "Remote Assault Cooldown: 15 → 13 s"
+       ],
+       "mine": false,
+       "verdict": "buff"
+      },
+      {
+       "name": "Aether",
+       "lines": [
+        "Durability: 506,000 → 550,000",
+        "Skyward cooldown 18 → 16 s",
+        "Vigour cooldown: 18 → 16 s"
+       ],
+       "mine": false,
+       "verdict": "buff"
+      },
+      {
+       "name": "Newton",
+       "lines": [
+        "Movement speed: 45 → 47 km/h"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      },
+      {
+       "name": "Rook",
+       "lines": [
+        "Durability: 753,000 → 800,000",
+        "Castling cooldown: 15 → 13 s"
+       ],
+       "mine": false,
+       "verdict": "buff"
+      },
+      {
+       "name": "Bjorn",
+       "lines": [
+        "Built-in weapon damage per particle: 30,000 → 19,500",
+        "Aegis capacity: 380,000 → 150,000"
+       ],
+       "mine": false,
+       "verdict": "nerf"
+      }
+     ]
+    },
+    {
+     "head": "Titan weapons",
+     "items": [
+      {
+       "name": "Furnace / Torch",
+       "lines": [
+        "Damage per particle:",
+        "- Furnace 1925 → 1310",
+        "- Torch 1540 → 870",
+        "Reload interval: 9 → 8 s"
+       ],
+       "mine": true,
+       "verdict": "mixed"
+      },
+      {
+       "name": "Venire / Vincere",
+       "lines": [
+        "AoE radius: 7 → 8 m",
+        "Horizontal & Vertical dispersion: 0.025 → 0.04",
+        "Damage per particle:",
+        "- Venire 2250 → 1720",
+        "- Vincere 1925 → 1145"
+       ],
+       "mine": false,
+       "verdict": "mixed"
+      },
+      {
+       "name": "Chasm / Void",
+       "lines": [
+        "Shot interval: 0.8 → 0.7 s",
+        "Damage per particle: 1300 → 995"
+       ],
+       "mine": true,
+       "verdict": "mixed"
+      },
+      {
+       "name": "Tonans / Fulgur",
+       "lines": [
+        "Damage per particle:",
+        "- Tonans  3270 → 3967",
+        "- Fulgur 2519 → 2645"
+       ],
+       "mine": false,
+       "verdict": "buff"
+      },
+      {
+       "name": "Dazzler / Lantern",
+       "lines": [
+        "Damage per particle:",
+        "- Dazzler : 1166 → 1545",
+        "- Lantern : 980 → 1030"
+       ],
+       "mine": false,
+       "verdict": "buff"
+      },
+      {
+       "name": "Huginn / Muninn",
+       "lines": [
+        "Damage per particle:",
+        "- Huginn 2570 → 3071",
+        "- Muninn 1950 → 2048"
+       ],
+       "mine": false,
+       "verdict": "buff"
+      },
+      {
+       "name": "Cyclone",
+       "lines": [
+        "Damage per particle: 702 → 853"
+       ],
+       "mine": false,
+       "verdict": "buff"
+      },
+      {
+       "name": "Krait",
+       "lines": [
+        "Damage per particle: 1818 → 1947"
+       ],
+       "mine": false,
+       "verdict": "buff"
+      },
+      {
+       "name": "Glaive",
+       "lines": [
+        "Damage per particle: 9975 → 11025"
+       ],
+       "mine": false,
+       "verdict": "buff"
+      },
+      {
+       "name": "Arbiter",
+       "lines": [
+        "Damage per particle: 2800 → 3150"
+       ],
+       "mine": false,
+       "verdict": "buff"
+      },
+      {
+       "name": "Evora",
+       "lines": [
+        "Damage per particle: 1290 → 1147"
+       ],
+       "mine": false,
+       "verdict": "nerf"
+      },
+      {
+       "name": "Oxy",
+       "lines": [
+        "Damage per particle: 3303 → 2891"
+       ],
+       "mine": true,
+       "verdict": "nerf"
+      },
+      {
+       "name": "Discordia",
+       "lines": [
+        "Damage per particle: 1364 → 1566"
+       ],
+       "mine": true,
+       "verdict": "buff"
+      },
+      {
+       "name": "Bulava",
+       "lines": [
+        "Damage per particle: 2700 → 3300"
+       ],
+       "mine": false,
+       "verdict": "buff"
+      },
+      {
+       "name": "Squall",
+       "lines": [
+        "Damage per particle: 890 → 960"
+       ],
+       "mine": false,
+       "verdict": "buff"
+      }
+     ]
+    },
+    {
+     "head": "Motherships",
+     "items": [
+      {
+       "name": "Stealther",
+       "lines": [
+        "Stealth Duration: 6 → 4 s",
+        "Repairable Durability: 17% → 10%"
+       ],
+       "mine": false,
+       "verdict": "nerf"
+      },
+      {
+       "name": "R’lyeh",
+       "lines": [
+        "Damage: 43,200 → 67,500",
+        "Damage to Maximum Durability: 2,5% → 4%",
+        "Duration: 9 → 10 s"
+       ],
+       "mine": false,
+       "verdict": "mixed"
+      },
+      {
+       "name": "Bifrost",
+       "lines": [
+        "Defense Points: 65 → 55",
+        "Defense Points accumulation duration: 7 → 3 s",
+        "Stack decay rate: 4 → 3 s",
+        "Time with Max Stacks: 3 → 2 s"
+       ],
+       "mine": false,
+       "verdict": "nerf"
+      },
+      {
+       "name": "Keel",
+       "lines": [
+        "Titan damage modifier: 240% → 200%",
+        "Damage: 50,000 → 40,000",
+        "Sequence shot interval: 2,2,2 → 3,3,3"
+       ],
+       "mine": false,
+       "verdict": "nerf"
+      }
+     ]
+    },
+    {
+     "head": "Fixes",
+     "items": [
+      {
+       "name": "Fixed an issue where \"For Enemy Slowdown: Damage Reduction\" of Scales drone did not work",
+       "lines": [],
+       "mine": false
+      },
+      {
+       "name": "Fixed an issue where robots and titans with STASIS BARRIER lost durability that they had repaired after the ability activation",
+       "lines": [],
+       "mine": false
+      },
+      {
+       "name": "Fixed an issue where robots with energy shields might lost the shield capacity event under the effect of Phase Shift or Phase Exile",
+       "lines": [],
+       "mine": false
+      },
+      {
+       "name": "Fixed an issue where critical legs damage visual effects would not appear on Ultimate Rhino",
+       "lines": [],
+       "mine": false
+      }
+     ]
+    }
+   ]
+  },
   {
    "ver": "12.4",
    "title": "Simulation Errors",
